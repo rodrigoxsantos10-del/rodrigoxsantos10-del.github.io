@@ -1,0 +1,267 @@
+[
+ {
+  "id": "C6_dezembro",
+  "id_tt": "T6_dezembro",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Dezembro é o mês do *\"te pago em janeiro\"*",
+    "sub": "4 regras para fechar o ano sem dinheiro na rua."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Combine o pagamento antes de começar",
+    "d": "Entrada, parcelas e datas por escrito. Combinado falado some na correria de fim de ano."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Peça entrada para o material",
+    "d": "Material do cliente não sai do seu bolso. Nem em dezembro."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Registre cada pagamento na hora",
+    "d": "Recebeu? Anota e manda o comprovante. Assim ninguém diz *\"já te paguei\"*."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Cobre antes das festas",
+    "d": "Perto do Natal o dinheiro do cliente vai para presente e viagem. Cobre cedo, com educação."
+   },
+   {
+    "kind": "cta",
+    "t": "Saiba quem te deve em 1 toque",
+    "d": "No EletriGestor PRO você vê quem deve, quanto e desde quando, e manda o comprovante no WhatsApp.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C7_passos",
+  "id_tt": "T7_passos",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Do orçamento ao *comprovante* em 4 passos",
+    "sub": "Tudo no celular. Sem caderno, sem planilha."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Monte o orçamento",
+    "d": "Serviços, material e taxa de visita. O app soma tudo para você."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Envie o PDF no WhatsApp",
+    "d": "Orçamento com cara de empresa, pronto para o cliente aprovar."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Registre os pagamentos",
+    "d": "Entrada, parcela ou à vista. O app abate do saldo e mostra *quanto falta receber*."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Mande o comprovante",
+    "d": "O cliente recebe no WhatsApp. Acabou a discussão do *\"já paguei\"*."
+   },
+   {
+    "kind": "stat",
+    "big": "No fim do mês",
+    "t": "Faturamento e lucro na tela",
+    "d": "Quanto entrou, quanto falta e quem está te devendo."
+   },
+   {
+    "kind": "cta",
+    "t": "Quer ver funcionando?",
+    "d": "Comente *APP* que eu te mostro.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C8_rodrigo",
+  "id_tt": "T8_rodrigo",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Quem está por trás do app",
+    "title": "Sou eletricista. Criei o app que *eu precisava*.",
+    "sub": "Rodrigo · eletrotécnico em Luziânia-GO"
+   },
+   {
+    "kind": "item",
+    "t": "O problema",
+    "d": "Orçamento no papel, pagamento anotado no caderno e cliente jurando que *já pagou*."
+   },
+   {
+    "kind": "item",
+    "t": "Por que um app de eletricista",
+    "d": "Cada serviço tem visita, material, entrada e parcela. App genérico não entende esse dia a dia."
+   },
+   {
+    "kind": "item",
+    "t": "O que eu fiz",
+    "d": "Juntei no EletriGestor PRO o que uso na rua: *orçamento, cobrança e controle de quem deve*."
+   },
+   {
+    "kind": "item",
+    "t": "Para quem é",
+    "d": "Eletricista autônomo que quer cobrar certo, receber em dia e trabalhar como empresa."
+   },
+   {
+    "kind": "cta",
+    "t": "Feito por eletricista, para eletricista.",
+    "d": "Conheça o EletriGestor PRO.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C9_oferta",
+  "id_tt": "T9_oferta",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "title": "Quanto custa parar de *perder dinheiro*?",
+    "sub": "Menos de R$ 1,40 por dia."
+   },
+   {
+    "kind": "stat",
+    "big": "R$ 497",
+    "t": "por ano",
+    "d": "Licença anual do EletriGestor PRO. Dá *menos de R$ 1,40 por dia*."
+   },
+   {
+    "kind": "list",
+    "t": "O que você leva",
+    "items": [
+     "Orçamento em PDF no WhatsApp",
+     "Controle de pagamentos e saldo",
+     "Comprovante para o cliente",
+     "Quem te deve e quanto",
+     "Faturamento e lucro do mês"
+    ]
+   },
+   {
+    "kind": "item",
+    "t": "Faça a conta",
+    "d": "Um único serviço de R$ 500 que você deixa de receber já custa *mais que a licença do ano inteiro*."
+   },
+   {
+    "kind": "cta",
+    "t": "Garanta sua licença anual",
+    "d": "Compra segura pela Hotmart.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "MS3_wallbox_perguntas",
+  "brand": "ms",
+  "slides": [
+   {
+    "kind": "cover",
+    "photo": "/home/claude/rodrigoxsantos10-del.github.io/social/gbp/midia/post-wallbox-chint.jpg",
+    "title": "4 perguntas antes de instalar um *wallbox*",
+    "sub": "É o que avaliamos na visita técnica."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Qual a potência do carregador?",
+    "d": "Modelos de 7 kW costumam ser monofásicos; os de 11 e 22 kW pedem rede trifásica. Isso define cabo e proteção."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Como é a alimentação da casa?",
+    "d": "Monofásica, bifásica ou trifásica, e quanta carga ainda está disponível para o carregador."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Qual a distância até a vaga?",
+    "d": "Quanto maior o trajeto, maior a seção do cabo para evitar queda de tensão e aquecimento."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "O quadro está preparado?",
+    "d": "Espaço para disjuntor e DR dedicados, DPS e aterramento em boas condições, conforme NBR 5410 e NBR 17019."
+   },
+   {
+    "kind": "photo",
+    "photo": "/home/claude/rodrigoxsantos10-del.github.io/social/gbp/midia/post-wallbox-chint.jpg",
+    "t": "Instalação real da MS",
+    "d": "Carregador com proteção dedicada ao lado. Responsável técnico registrado no CRT, com emissão de TRT."
+   },
+   {
+    "kind": "cta",
+    "t": "Vai instalar um wallbox?",
+    "d": "Comente *WALLBOX* ou chame no WhatsApp (61) 98121-4135.",
+    "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"
+   }
+  ]
+ },
+ {
+  "id": "MS4_ar_condicionado",
+  "brand": "ms",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Verão",
+    "title": "Vai instalar\n*ar-condicionado*?",
+    "sub": "Veja o que a parte elétrica precisa ter antes de ligar o aparelho."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Circuito exclusivo",
+    "d": "O ar-condicionado não deve dividir circuito com tomadas de uso geral. Sobrecarga aquece fios e desarma o disjuntor."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Cabo e disjuntor corretos",
+    "d": "Dimensionados pela potência do aparelho e pela distância até o quadro, conforme a NBR 5410."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Tensão certa",
+    "d": "Confira se o aparelho é 127 V ou 220 V antes de comprar e de passar o circuito."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Aterramento",
+    "d": "Protege pessoas e equipamento. Em muitos casos, o fabricante exige para manter a garantia."
+   },
+   {
+    "kind": "item",
+    "n": "5",
+    "t": "DR e DPS no quadro",
+    "d": "O DR protege contra choque; o DPS ajuda a proteger contra surtos, comuns na época de chuvas."
+   },
+   {
+    "kind": "cta",
+    "t": "Precisa preparar a instalação?",
+    "d": "Comente *AR* ou chame no WhatsApp (61) 98121-4135.",
+    "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"
+   }
+  ]
+ }
+]
