@@ -470,7 +470,7 @@ def main():
     write("favicon.svg", LOGO.replace('class="logo-mark" ', 'xmlns="http://www.w3.org/2000/svg" '))
     write("logo.svg", LOGO.replace('class="logo-mark" ', 'xmlns="http://www.w3.org/2000/svg" '))
     idx = head("Energia Solar em Luziânia, DF e Entorno | MS Luz Solar",
-               "Reduza sua conta de luz em até 90% com energia solar. Simulação gratuita, projeto, homologação e instalação em Luziânia, Brasília e Entorno do DF. Fale no WhatsApp.",
+               "Energia solar em Luziânia, Brasília e Entorno do DF: reduza a conta de luz em até 90%. Simulação grátis, projeto, homologação e instalação.",
                "/", [faq_ld()])
     idx += hero("Sua conta de luz <em>até 90% menor</em> com energia solar",
                 "Projeto, homologação e instalação de energia solar para casas, empresas e propriedades rurais em Luziânia, Brasília e todo o Entorno do DF.")
@@ -482,20 +482,22 @@ def main():
         bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": DOMAIN + "/"},
             {"@type": "ListItem", "position": 2, "name": f"Energia solar em {c['nome']}", "item": DOMAIN + path}]}
-        p = head(f"Energia Solar em {c['nome']} - {c['uf']} | Simulação Grátis | MS Luz Solar",
-                 f"Energia solar em {c['nome']}-{c['uf']}: reduza sua conta de luz em até 90%. Projeto, homologação e instalação para casas, empresas e área rural. Simulação gratuita no WhatsApp.",
+        _t = f"Energia Solar em {c['nome']}-{c['uf']} | MS Luz Solar"
+        if len(_t) > 60: _t = f"Energia Solar em {c['nome']}-{c['uf']}"
+        p = head(_t,
+                 f"Energia solar em {c['nome']}-{c['uf']}: projeto, homologação e instalação para casa, empresa e área rural. Simulação grátis no WhatsApp.",
                  path, [bc])
-        p += hero(f"Energia solar em <em>{c['nome']}</em>", f"Reduza sua conta de luz em até 90%. Simulação gratuita, projeto, homologação e instalação para casas, empresas e área rural em {c['nome']} - {c['uf']}.", pill=f"Atendimento em {c['nome']} - {c['uf']}")
-        p += f'<section class="alt"><div class="wrap"><p class="crumbs"><a href="{BASE}">Início</a> › Energia solar em {c["nome"]}</p><h2>Por que instalar energia solar em <em>{c["nome"]}</em>?</h2><p class="sec-lead">{c["texto"]} Fazemos a simulação gratuita com base na sua conta, cuidamos do projeto e da aprovação na distribuidora e entregamos o sistema funcionando.</p></div></section>'
-        p += extra.local_block(sys.modules[__name__], c) + sec_simulador() + sec_beneficios() + sec_passos() + extra.sec_guias(BASE) + sec_contato(c["nome"]) + sec_final() + foot()
+        p += hero(f"Energia solar em <em>{c['nome']}</em>", c["texto"], pill=f"Atendimento em {c['nome']} - {c['uf']}")
+        p += f'<section class="alt"><div class="wrap"><p class="crumbs"><a href="{BASE}">Início</a> › Energia solar em {c["nome"]}</p><h2>Por que instalar energia solar em <em>{c["nome"]}</em>?</h2><p class="sec-lead">{extra.LOCAL[c["slug"]]["perfil"]} Veja abaixo como funciona a aprovação aqui e o que perguntam os clientes da cidade. Para entender os benefícios e as etapas em geral, veja a <a href="{BASE}">página inicial</a>.</p></div></section>'
+        p += extra.local_block(sys.modules[__name__], c) + sec_simulador() + extra.sec_guias(BASE) + sec_contato(c["nome"]) + sec_final() + foot()
         write(path.strip("/") + "/index.html", p)
         urls.append(DOMAIN + path)
     urls += extra.run(sys.modules[__name__])
     urls += [DOMAIN + "/privacidade.html", DOMAIN + "/termos.html"]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>2026-11-26</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{u}</loc><lastmod>2026-11-29</lastmod></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sm)
     write("robots.txt", "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["*","Googlebot","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","Applebot-Extended"]) + f"Sitemap: {DOMAIN}/sitemap.xml\n")
-    write("404.html", head("Página não encontrada | MS Luz Solar", "Página não encontrada.", "/404.html") + hero("Página não <em>encontrada</em>", "Mas a sua economia está a um clique. Volte para o início ou fale com a gente no WhatsApp.") + foot())
+    write("404.html", head("Página não encontrada | MS Luz Solar", "Página não encontrada.", "/404.html").replace("index,follow,max-image-preview:large","noindex,follow") + hero("Página não <em>encontrada</em>", "Mas a sua economia está a um clique. Volte para o início ou fale com a gente no WhatsApp.") + foot())
     legal = lambda t, body: head(f"{t} | MS Luz Solar", f"{t} do site da MS Luz Solar.", "/" + ("privacidade" if "Priv" in t else "termos") + ".html") + f'<section><div class="wrap" style="max-width:820px"><h1 style="font-size:40px">{t}</h1>{body}</div></section>' + foot()
     write("privacidade.html", legal("Política de Privacidade", """<p class="sec-lead" style="margin-top:12px">Última atualização: 26/11/2026.</p>
 <h2 style="font-size:24px;margin-top:28px">Quem somos</h2><p>MS Luz Solar é a linha de energia solar da MS Manutenção Residencial e Industrial (CNPJ 56.964.600/0001-24), Luziânia-GO. Contato: WhatsApp (61) 98121-4135.</p>

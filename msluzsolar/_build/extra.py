@@ -47,7 +47,7 @@ SERVICOS = [
              ("Previsibilidade", "Com menos dependência da tarifa, o planejamento financeiro fica mais seguro diante de reajustes e bandeiras tarifárias."),
              ("Experiência em elétrica comercial e industrial", "Como linha solar da MS Manutenção, avaliamos também o quadro, a proteção e a infraestrutura elétrica do imóvel — essencial para um sistema seguro.")]},
  {"slug": "energia-solar-rural", "nome": "Energia solar rural", "h1": "Energia solar <em>rural</em> e para o agronegócio",
-  "desc": "Energia solar rural em Luziânia, Cristalina e Entorno do DF: irrigação, bombeamento, granjas e armazéns. Usina em solo e autoconsumo remoto. Estudo gratuito.",
+  "desc": "Energia solar rural em Luziânia, Cristalina e Entorno do DF: irrigação, bombeamento, granjas e armazéns. Usina em solo. Estudo gratuito.",
   "lead": "Bombas, irrigação, ordenha, resfriamento e armazéns: no campo, energia é custo de produção. Com energia solar, esse custo cai e a propriedade fica mais competitiva.",
   "blocos": [("Usina em solo", "Quando há espaço, a usina em solo permite a melhor orientação para o sol, facilita a limpeza e não depende do telhado."),
              ("Autoconsumo remoto", "A energia gerada na propriedade pode abater a conta de outros imóveis do mesmo titular, na área da mesma distribuidora."),
@@ -132,7 +132,7 @@ def run(m):
         path = f"/{s['slug']}/"
         svc = {"@context": "https://schema.org", "@type": "Service", "name": s["nome"], "serviceType": "Instalação de energia solar fotovoltaica",
                "provider": {"@id": D + "/#empresa"}, "areaServed": [f"{c['nome']} - {c['uf']}" for c in m.CIDADES], "description": s["desc"], "url": D + path}
-        p = m.head(f"{s['nome']} em Luziânia, DF e Entorno | MS Luz Solar", s["desc"], path, [svc, bc(("Início", "/"), (s["nome"], path))])
+        p = m.head(f"{s['nome']} em Luziânia e DF | MS Luz Solar", s["desc"], path, [svc, bc(("Início", "/"), (s["nome"], path))])
         p += m.hero(s["h1"], s["lead"], pill=s["nome"])
         cards = "".join(f'<div class="card"><h3>{t}</h3><p>{d}</p></div>' for t, d in s["blocos"])
         p += f'<section class="alt"><div class="wrap"><p class="crumbs"><a href="{B}">Início</a> › {s["nome"]}</p><h2>Como funciona o nosso serviço de <em>{s["nome"].lower()}</em></h2><div class="grid g2">{cards}</div></div></section>'
@@ -146,7 +146,7 @@ def run(m):
                "datePublished": "2026-11-26", "dateModified": "2026-11-26", "mainEntityOfPage": D + path, "image": D + "/og.jpg",
                "author": {"@type": "Person", "name": "Rodrigo Xavier dos Santos", "jobTitle": "Eletrotécnico (registro no CRT)"},
                "publisher": {"@id": D + "/#empresa"}}
-        p = m.head(f"{g['titulo']} | MS Luz Solar", g["desc"], path, [art, bc(("Início", "/"), ("Guias", "/guia/"), (g["titulo"], path))])
+        p = m.head(g['titulo'] if len(g['titulo'])>45 else f"{g['titulo']} | MS Luz Solar", g["desc"], path, [art, bc(("Início", "/"), ("Guias", "/guia/"), (g["titulo"], path))])
         body = "".join(f'<h2>{t}</h2>{c.replace("{BASE}", B)}' for t, c in g["secoes"])
         p += f'''<section><div class="wrap art"><p class="crumbs"><a href="{B}">Início</a> › <a href="{B}guia/">Guias</a></p>
 <h1 style="font-size:clamp(32px,4.4vw,48px)">{g["titulo"]}</h1><p class="meta">Por Rodrigo Xavier dos Santos, eletrotécnico (registro no CRT) · Atualizado em 26/11/2026</p>
