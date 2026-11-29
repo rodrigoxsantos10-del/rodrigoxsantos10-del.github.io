@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gera o site estático da MS Luz Solar (msluzsolar.com.br).
 
-PREVIEW=True  -> publica em rodrigoxsantos10-del.github.io/msluzsolar/ com noindex (evita conteúdo duplicado)
+Padrão -> publica em rodrigoxsantos10-del.github.io/msluzsolar/ (indexável)
 PREVIEW=False -> versão final para o domínio próprio (index liberado, caminhos na raiz)
 Uso: python3 build.py [--final]
 """
@@ -27,7 +27,7 @@ CIDADES = [
     {"slug": "brasilia-df", "nome": "Brasília", "uf": "DF", "texto": "Atendemos residências, comércios e empresas no Distrito Federal: Plano Piloto, Gama, Santa Maria, Samambaia, Taguatinga, Ceilândia, Águas Claras, Park Way, Jardim Botânico e demais regiões administrativas. O DF tem uma das melhores irradiações solares do país."},
     {"slug": "valparaiso-de-goias", "nome": "Valparaíso de Goiás", "uf": "GO", "texto": "Levamos energia solar para casas e comércios de Valparaíso de Goiás, com projeto personalizado, homologação na distribuidora e instalação feita por equipe qualificada."},
     {"slug": "cidade-ocidental", "nome": "Cidade Ocidental", "uf": "GO", "texto": "Em Cidade Ocidental, no Jardim ABC e região, ajudamos famílias e empresas a reduzir a conta de luz com sistemas fotovoltaicos dimensionados pelo consumo real de cada imóvel."},
-    {"slug": "jardim-inga-luziania", "nome": "Jardim Ingá", "uf": "GO", "texto": "Atendemos o Jardim Ingá e bairros vizinhos em Luziânia — Parque Nápolis, Pedregal, Mandu e região — com simulação gratuita, projeto personalizado, homologação na distribuidora e instalação por equipe qualificada, aqui pertinho de você."},
+    {"slug": "jardim-inga-luziania", "nome": "Jardim Ingá", "uf": "GO", "texto": "Atendemos o Jardim Ingá, o Parque Nápolis e a região, em Luziânia-GO, com simulação gratuita, projeto personalizado, homologação na distribuidora e instalação por equipe qualificada, aqui pertinho de você."},
     {"slug": "cristalina", "nome": "Cristalina", "uf": "GO", "texto": "Em Cristalina, além de residências e comércios, atendemos propriedades rurais: irrigação, bombeamento, granjas e armazéns, com opção de instalação em solo."},
 ]
 
@@ -253,7 +253,7 @@ JS = r"""
  function calc(){
   let v=parseFloat(String(inp.value).replace(/\D/g,''))||0;
   const kwh=v/1.0, kwp=Math.max(kwh/120,0), placas=Math.ceil(kwp*1000/580);
-  const eMin=v*.75, eMax=v*.90;
+  const base=Math.max(v-50,0), eMin=base*.75, eMax=base*.90;
   document.getElementById('rMes').textContent=v?fmt(eMin)+' a '+fmt(eMax):'—';
   document.getElementById('rAno').textContent=v?fmt(eMin*12)+'+':'—';
   document.getElementById('r25').textContent=v?fmt(eMin*12*25)+'+':'—';
@@ -310,7 +310,7 @@ def head(title, desc, path, extra_ld=None):
     url = DOMAIN + path
     robots = '<meta name="robots" content="index,follow,max-image-preview:large">'
     ld = [{
-        "@context": "https://schema.org", "@type": "LocalBusiness", "@id": DOMAIN + "/#empresa",
+        "@context": "https://schema.org", "@type": "LocalBusiness", "@id": DOMAIN + "/#empresa", "parentOrganization": {"@id": "https://rodrigoxsantos10-del.github.io/msmanutencao/#negocio"},
         "name": "MS Luz Solar", "description": "Projeto, homologação e instalação de sistemas de energia solar fotovoltaica no DF e Entorno.",
         "url": DOMAIN + "/", "telephone": "+55 61 98121-4135", "image": DOMAIN + "/og.jpg", "logo": DOMAIN + "/logo.svg",
         "priceRange": "$$", "taxID": "56.964.600/0001-24", "address": {"@type": "PostalAddress", "addressLocality": "Luziânia", "addressRegion": "GO", "addressCountry": "BR"},
@@ -319,8 +319,7 @@ def head(title, desc, path, extra_ld=None):
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "12:00"}],
         "legalName": "MS Manutenção Residencial e Industrial", "inLanguage": "pt-BR",
         "contactPoint": {"@type": "ContactPoint", "telephone": "+55-61-98121-4135", "contactType": "customer service", "areaServed": ["BR-GO", "BR-DF"], "availableLanguage": "pt-BR"},
-        "founder": {"@type": "Person", "name": "Rodrigo Xavier dos Santos", "jobTitle": "Eletrotécnico", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Registro profissional no CRT (Conselho Regional dos Técnicos Industriais)"}},
-        "hasMap": "https://www.google.com/maps/search/?api=1&query=Luzi%C3%A2nia+GO",
+        "founder": {"@type": "Person", "name": "Rodrigo Xavier dos Santos", "jobTitle": "Eletrotécnico", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Registro profissional no CRT (Conselho Regional dos Técnicos Industriais)", "identifier": "06870181616"}},
         "geo": {"@type": "GeoCoordinates", "latitude": -16.2525, "longitude": -47.9501},
         "knowsAbout": ["Energia solar fotovoltaica", "Sistemas on-grid", "Homologação na distribuidora", "Autoconsumo remoto", "Energia solar rural"],
     }]
@@ -339,6 +338,7 @@ def head(title, desc, path, extra_ld=None):
 <script>!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1941974503226307');fbq('track','PageView');</script>
 <meta name="theme-color" content="#0A2342">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="MS Luz Solar">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="MS Luz Solar - energia solar no DF e Entorno">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{DOMAIN}/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -390,14 +390,14 @@ def sec_simulador():
 <div class="sim"><div class="sim-box">
 <label for="conta">Valor médio da conta de luz (por mês)</label>
 <div class="money">R$<input id="conta" inputmode="numeric" autocomplete="off" value="450" aria-describedby="nota-sim"></div>
-<input id="contaR" type="range" min="100" max="5000" step="10" value="450" aria-label="Ajustar valor da conta">
-<div class="range-l"><span>R$ 100</span><span>R$ 5.000+</span></div>
+<input id="contaR" type="range" min="200" max="5000" step="10" value="450" aria-label="Ajustar valor da conta">
+<div class="range-l"><span>R$ 200</span><span>R$ 5.000+</span></div>
 <div class="seg" role="group" aria-label="Tipo de imóvel"><button type="button" data-t="residencial" aria-pressed="true">Casa</button><button type="button" data-t="comercial" aria-pressed="false">Empresa</button><button type="button" data-t="rural" aria-pressed="false">Rural</button></div>
 <ul class="incl"><li>Simulação e proposta sem custo</li><li>Projeto técnico e homologação na distribuidora</li><li>Instalação por equipe qualificada</li><li>Opções de pagamento e financiamento</li></ul>
 </div>
 <div class="sim-res" aria-live="polite"><span class="res-lbl">Economia estimada por mês</span><div class="res-big" id="rMes">—</div>
 <div class="res-grid"><div><b id="rAno">—</b><span>economia por ano</span></div><div><b id="r25">—</b><span>em 25 anos (sem reajustes)</span></div><div><b id="rKwp">—</b><span>potência aproximada</span></div><div><b id="rPlacas">—</b><span>módulos de ~580 W</span></div></div>
-<a id="simWa" class="btn btn-wa" href="#" target="_blank" rel="noopener">{WA_SVG}Receber proposta exata no WhatsApp</a>
+<a id="simWa" class="btn btn-wa" href="https://wa.me/5561981214135" target="_blank" rel="noopener">{WA_SVG}Receber proposta no WhatsApp</a>
 <p class="note" id="nota-sim">Estimativa aproximada (tarifa média de R$ 1,00/kWh e geração típica do DF/GO). A proposta real considera seu histórico de consumo, telhado e distribuidora.</p></div></div></div></section>'''
 
 def sec_solucoes():
@@ -428,7 +428,7 @@ def sec_faq():
 def sec_contato(cidade_default=""):
     opts = "".join(f'<option{" selected" if c["nome"]==cidade_default else ""}>{c["nome"]} - {c["uf"]}</option>' for c in CIDADES) + "<option>Outra cidade</option>"
     cities = "".join(f'<a href="{BASE}energia-solar-{c["slug"]}/">{ic("pin")}{c["nome"]}</a>' for c in CIDADES)
-    return f'''<section id="contato"><div class="wrap"><div class="eyebrow">Contato</div><h2>Peça sua <em>simulação gratuita</em></h2><p class="sec-lead">Responda em 30 segundos e fale direto com um especialista no WhatsApp.</p>
+    return f'''<section id="contato"><div class="wrap"><div class="eyebrow">Contato</div><h2>Peça sua <em>simulação gratuita</em></h2><p class="sec-lead">Mande uma foto da conta de luz no WhatsApp e fale direto com o Rodrigo, responsável técnico. Se preferir, preencha abaixo.</p>
 <div class="contact">
 <form id="orc" novalidate><input type="text" name="empresa_site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Como podemos te chamar?"></label>
@@ -441,9 +441,9 @@ def sec_contato(cidade_default=""):
 <button class="btn btn-sun" type="submit">Quero minha simulação gratuita</button>
 <p id="orc-st" role="status" aria-live="polite" class="st"></p></form>
 <div><div class="ch">
-<a href="{wa('Olá! Vim pelo site da MS Luz Solar e quero uma simulação de energia solar.')}" target="_blank" rel="noopener"><div class="ico" style="background:#E3F6EA;color:var(--green)">{WA_SVG}</div><div><b>WhatsApp</b><span>{PHONE} · resposta rápida</span></div></a>
+<a href="{wa('Olá! Vim pelo site da MS Luz Solar e quero uma simulação de energia solar.')}" target="_blank" rel="noopener"><div class="ico" style="background:#E3F6EA;color:var(--green)">{WA_SVG}</div><div><b>WhatsApp</b><span>{PHONE} · seg. a sex. 7h-19h, sáb. 7h-12h</span></div></a>
 <a href="tel:+5561981214135"><div class="ico" style="background:#FFF1CC;color:var(--orange)">{ic("phone")}</div><div><b>Telefone</b><span>{PHONE}</span></div></a>
-<a href="{IG}" target="_blank" rel="noopener"><div class="ico" style="background:#FDE7F1;color:#C13584">{ic("sun")}</div><div><b>Instagram</b><span>@msluzsolar · dicas todos os dias</span></div></a>
+<a href="{IG}" target="_blank" rel="noopener"><div class="ico" style="background:#FDE7F1;color:#C13584">{ic("sun")}</div><div><b>Instagram</b><span>@msluzsolar · dicas sobre energia solar</span></div></a>
 </div><p style="margin-top:22px;font-weight:800;color:var(--navy)">Atendemos DF e Entorno:</p><div class="cities">{cities}</div>
 <div class="map"><iframe title="Mapa da área de atendimento da MS Luz Solar — Luziânia, Entorno e DF" src="https://www.google.com/maps?q=Luzi%C3%A2nia%20-%20GO&z=9&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
 </div></div></section>'''
@@ -469,7 +469,7 @@ def main():
     write("estilo.css", CSS.strip() + extra.EXTRA_CSS); write("app.js", JS.strip())
     write("favicon.svg", LOGO.replace('class="logo-mark" ', 'xmlns="http://www.w3.org/2000/svg" '))
     write("logo.svg", LOGO.replace('class="logo-mark" ', 'xmlns="http://www.w3.org/2000/svg" '))
-    idx = head("Energia Solar em Luziânia, DF e Entorno | MS Luz Solar",
+    idx = head("Energia Solar no DF e Entorno | MS Luz Solar",
                "Energia solar em Luziânia, Brasília e Entorno do DF: reduza a conta de luz em até 90%. Simulação grátis, projeto, homologação e instalação.",
                "/", [faq_ld()])
     idx += hero("Sua conta de luz <em>até 90% menor</em> com energia solar",
@@ -487,8 +487,8 @@ def main():
         p = head(_t,
                  f"Energia solar em {c['nome']}-{c['uf']}: projeto, homologação e instalação para casa, empresa e área rural. Simulação grátis no WhatsApp.",
                  path, [bc])
-        p += hero(f"Energia solar em <em>{c['nome']}</em>", c["texto"], pill=f"Atendimento em {c['nome']} - {c['uf']}")
-        p += f'<section class="alt"><div class="wrap"><p class="crumbs"><a href="{BASE}">Início</a> › Energia solar em {c["nome"]}</p><h2>Por que instalar energia solar em <em>{c["nome"]}</em>?</h2><p class="sec-lead">{extra.LOCAL[c["slug"]]["perfil"]} Veja abaixo como funciona a aprovação aqui e o que perguntam os clientes da cidade. Para entender os benefícios e as etapas em geral, veja a <a href="{BASE}">página inicial</a>.</p></div></section>'
+        p += hero(f"Energia solar em <em>{c['nome']}</em>", c["texto"], pill=("Atendimento no Jardim Ingá, Luziânia-GO" if c["slug"]=="jardim-inga-luziania" else f"Atendimento em {c['nome']} - {c['uf']}"))
+        p += f'<section class="alt"><div class="wrap"><p class="crumbs"><a href="{BASE}">Início</a> › Energia solar em {c["nome"]}</p><h2>Por que instalar energia solar em <em>{c["nome"]}</em>?</h2><p class="sec-lead">Veja abaixo como funciona a aprovação aqui e o que perguntam os clientes da cidade. Para entender os benefícios e as etapas em geral, veja a <a href="{BASE}">página inicial</a>.</p></div></section>'
         p += extra.local_block(sys.modules[__name__], c) + sec_simulador() + extra.sec_guias(BASE) + sec_contato(c["nome"]) + sec_final() + foot()
         write(path.strip("/") + "/index.html", p)
         urls.append(DOMAIN + path)
@@ -499,13 +499,13 @@ def main():
     write("robots.txt", "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["*","Googlebot","Bingbot","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-SearchBot","PerplexityBot","Google-Extended","Applebot-Extended"]) + f"Sitemap: {DOMAIN}/sitemap.xml\n")
     write("404.html", head("Página não encontrada | MS Luz Solar", "Página não encontrada.", "/404.html").replace("index,follow,max-image-preview:large","noindex,follow") + hero("Página não <em>encontrada</em>", "Mas a sua economia está a um clique. Volte para o início ou fale com a gente no WhatsApp.") + foot())
     legal = lambda t, body: head(f"{t} | MS Luz Solar", f"{t} do site da MS Luz Solar.", "/" + ("privacidade" if "Priv" in t else "termos") + ".html") + f'<section><div class="wrap" style="max-width:820px"><h1 style="font-size:40px">{t}</h1>{body}</div></section>' + foot()
-    write("privacidade.html", legal("Política de Privacidade", """<p class="sec-lead" style="margin-top:12px">Última atualização: 26/11/2026.</p>
+    write("privacidade.html", legal("Política de Privacidade", """<p class="sec-lead" style="margin-top:12px">Última atualização: 29/11/2026.</p>
 <h2 style="font-size:24px;margin-top:28px">Quem somos</h2><p>MS Luz Solar é a linha de energia solar da MS Manutenção Residencial e Industrial (CNPJ 56.964.600/0001-24), Luziânia-GO. Contato: WhatsApp (61) 98121-4135.</p>
 <h2 style="font-size:24px;margin-top:28px">Quais dados coletamos</h2><p>Nome, telefone, cidade, tipo de imóvel, valor médio da conta de luz e observações que você informa no formulário, além de dados de navegação coletados por ferramentas do Google (Google Analytics e Google Ads) e da Meta (Pixel do Facebook/Instagram), como páginas visitadas e cliques nos botões de contato.</p>
-<h2 style="font-size:24px;margin-top:28px">Para que usamos</h2><p>Exclusivamente para entrar em contato sobre a simulação e a proposta de energia solar e para medir o desempenho do site e dos anúncios. Não vendemos seus dados.</p>
+<h2 style="font-size:24px;margin-top:28px">Para que usamos</h2><p>Exclusivamente para entrar em contato sobre a simulação e a proposta de energia solar e para medir o desempenho do site e dos anúncios. Não vendemos seus dados. Os dados do formulário passam por uma ferramenta de automação (Make) que os encaminha para o nosso atendimento, e as ferramentas do Google e da Meta medem as visitas.</p>
 <h2 style="font-size:24px;margin-top:28px">Base legal e seus direitos (LGPD)</h2><p>Tratamos os dados com base no seu consentimento (Lei 13.709/2018). Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo WhatsApp (61) 98121-4135.</p>
 <h2 style="font-size:24px;margin-top:28px">Cookies</h2><p>Usamos cookies do Google e da Meta para estatísticas e mensuração de anúncios. Você pode bloqueá-los nas configurações do seu navegador.</p>"""))
-    write("termos.html", legal("Termos de Uso", """<p class="sec-lead" style="margin-top:12px">Última atualização: 26/11/2026.</p>
+    write("termos.html", legal("Termos de Uso", """<p class="sec-lead" style="margin-top:12px">Última atualização: 29/11/2026.</p>
 <h2 style="font-size:24px;margin-top:28px">Simulador</h2><p>Os valores exibidos no simulador são estimativas aproximadas, baseadas em médias de tarifa e geração solar na região. Não constituem proposta comercial. A proposta oficial depende da análise do seu histórico de consumo, do local de instalação e das regras da distribuidora.</p>
 <h2 style="font-size:24px;margin-top:28px">Informações do site</h2><p>O conteúdo tem caráter informativo. Condições de pagamento, financiamento, prazos e garantias são definidos na proposta comercial.</p>
 <h2 style="font-size:24px;margin-top:28px">Contato</h2><p>MS Manutenção Residencial e Industrial · CNPJ 56.964.600/0001-24 · Luziânia-GO · WhatsApp (61) 98121-4135.</p>"""))
@@ -516,7 +516,7 @@ def main():
 - Cidades atendidas: {cidades_txt} e Entorno do DF
 - Contato: WhatsApp e telefone (61) 98121-4135 — https://wa.me/5561981214135
 - Horário: segunda a sexta, 7h às 19h, e sábado, 7h às 12h
-- Responsável técnico: Rodrigo Xavier dos Santos, eletrotécnico, registro no CRT
+- Responsável técnico: Rodrigo Xavier dos Santos, eletrotécnico, CRT 06870181616
 - Instagram: https://www.instagram.com/msluzsolar/
 
 ## Páginas

@@ -8,7 +8,7 @@
  function calc(){
   let v=parseFloat(String(inp.value).replace(/\D/g,''))||0;
   const kwh=v/1.0, kwp=Math.max(kwh/120,0), placas=Math.ceil(kwp*1000/580);
-  const eMin=v*.75, eMax=v*.90;
+  const base=Math.max(v-50,0), eMin=base*.75, eMax=base*.90;
   document.getElementById('rMes').textContent=v?fmt(eMin)+' a '+fmt(eMax):'—';
   document.getElementById('rAno').textContent=v?fmt(eMin*12)+'+':'—';
   document.getElementById('r25').textContent=v?fmt(eMin*12*25)+'+':'—';

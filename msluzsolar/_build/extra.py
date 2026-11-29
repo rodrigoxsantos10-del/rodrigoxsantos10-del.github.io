@@ -21,7 +21,7 @@ LOCAL = {
    "perfil": "Em Cidade Ocidental, a combinação de casas com quintal e chácaras próximas ao Jardim ABC permite projetos tanto no telhado quanto em solo, conforme o espaço disponível.",
    "faq": [("Atendem o Jardim ABC?", "Sim. Atendemos Cidade Ocidental, o Jardim ABC e as chácaras da região."),
            ("Meu telhado é pequeno. Tem solução?", "Avaliamos alternativas como estrutura em solo, garagem ou uso de créditos gerados em outro imóvel do mesmo titular (autoconsumo remoto).")]},
- "jardim-inga-luziania": {"bairros": "Jardim Ingá, Parque Nápolis, Pedregal, Mandu, Parque Estrela Dalva e região",
+ "jardim-inga-luziania": {"bairros": "Jardim Ingá, Parque Nápolis, Parque Estrela Dalva e região",
    "perfil": "O Jardim Ingá é um dos polos que mais crescem em Luziânia, com muitas casas novas e comércios. Instalar energia solar logo após a construção ou reforma facilita o projeto e começa a gerar economia desde cedo.",
    "faq": [("Estou construindo no Jardim Ingá. Quando instalar?", "O ideal é planejar junto com a obra: assim já deixamos o quadro e a passagem dos cabos preparados, e o sistema pode ser ligado assim que a unidade consumidora estiver ativa."),
            ("Vocês vão até o Jardim Ingá para a visita?", "Sim, estamos na mesma região. A visita técnica é agendada pelo WhatsApp.")]},
@@ -51,7 +51,7 @@ SERVICOS = [
   "lead": "Bombas, irrigação, ordenha, resfriamento e armazéns: no campo, energia é custo de produção. Com energia solar, esse custo cai e a propriedade fica mais competitiva.",
   "blocos": [("Usina em solo", "Quando há espaço, a usina em solo permite a melhor orientação para o sol, facilita a limpeza e não depende do telhado."),
              ("Autoconsumo remoto", "A energia gerada na propriedade pode abater a conta de outros imóveis do mesmo titular, na área da mesma distribuidora."),
-             ("Infraestrutura elétrica rural", "Avaliamos padrão de entrada, aterramento e proteção contra surtos — itens importantes em áreas rurais sujeitas a descargas atmosféricas."),
+             ("Infraestrutura elétrica rural", "Avaliamos aterramento, quadro e proteção contra surtos — itens importantes em áreas rurais sujeitas a descargas atmosféricas."),
              ("Para quem é", "Chácaras, fazendas, granjas, pivôs de irrigação, poços artesianos, laticínios e armazéns no Entorno do DF.")]},
 ]
 
@@ -59,7 +59,7 @@ GUIAS = [
  {"slug": "quanto-custa-energia-solar", "titulo": "Quanto custa energia solar e em quanto tempo ela se paga?",
   "desc": "Entenda o que define o preço de um sistema de energia solar, como calcular a economia e o tempo de retorno no DF e Entorno. Guia da MS Luz Solar.",
   "resumo": "O preço de um sistema de energia solar depende principalmente do seu consumo de energia (kWh por mês), que define a potência necessária (kWp). Na maioria dos projetos residenciais e comerciais, o sistema se paga em poucos anos apenas com a economia na conta de luz e continua gerando por décadas.",
-  "secoes": [("O que define o preço", "<p>Quatro fatores pesam no valor final:</p><ul><li><strong>Consumo mensal (kWh):</strong> quanto mais energia você usa, maior o sistema.</li><li><strong>Equipamentos:</strong> marca e tecnologia dos módulos e do inversor.</li><li><strong>Tipo de telhado ou estrutura:</strong> cerâmico, metálico, laje ou solo.</li><li><strong>Distância e infraestrutura elétrica:</strong> cabeamento, quadro e padrão de entrada.</li></ul>"),
+  "secoes": [("O que define o preço", "<p>Quatro fatores pesam no valor final:</p><ul><li><strong>Consumo mensal (kWh):</strong> quanto mais energia você usa, maior o sistema.</li><li><strong>Equipamentos:</strong> marca e tecnologia dos módulos e do inversor.</li><li><strong>Tipo de telhado ou estrutura:</strong> cerâmico, metálico, laje ou solo.</li><li><strong>Distância e infraestrutura elétrica:</strong> cabeamento e quadro.</li></ul>"),
              ("Como estimar o tamanho do sistema", "<p>Uma regra prática para o DF e Goiás: cada 1 kWp instalado gera, em média, cerca de 120 kWh por mês. Uma casa que consome 400 kWh por mês precisaria de algo em torno de 3,3 kWp. A proposta real considera o histórico de 12 meses, a orientação do telhado e as perdas do sistema.</p>"),
              ("Como calcular a economia", "<p>A energia gerada abate o consumo da conta. Continuam a cobrança mínima (custo de disponibilidade: 30, 50 ou 100 kWh conforme a ligação seja monofásica, bifásica ou trifásica), a contribuição de iluminação pública e parte da tarifa de uso da rede prevista na Lei 14.300. Por isso falamos em redução de <strong>até 90%</strong>, e não em conta zerada.</p>"),
              ("Tempo de retorno (payback)", "<p>O payback é o investimento dividido pela economia anual. Como a tarifa de energia costuma subir com o tempo, a economia em reais tende a crescer ano a ano, o que encurta o retorno. As placas têm garantia de performance de até 25 anos — ou seja, depois do retorno vêm muitos anos de economia.</p>"),
@@ -132,11 +132,11 @@ def run(m):
         path = f"/{s['slug']}/"
         svc = {"@context": "https://schema.org", "@type": "Service", "name": s["nome"], "serviceType": "Instalação de energia solar fotovoltaica",
                "provider": {"@id": D + "/#empresa"}, "areaServed": [f"{c['nome']} - {c['uf']}" for c in m.CIDADES], "description": s["desc"], "url": D + path}
-        p = m.head(f"{s['nome']} em Luziânia e DF | MS Luz Solar", s["desc"], path, [svc, bc(("Início", "/"), (s["nome"], path))])
+        p = m.head(f"{s['nome']} no DF e Entorno | MS Luz Solar", s["desc"], path, [svc, bc(("Início", "/"), (s["nome"], path))])
         p += m.hero(s["h1"], s["lead"], pill=s["nome"])
         cards = "".join(f'<div class="card"><h3>{t}</h3><p>{d}</p></div>' for t, d in s["blocos"])
         p += f'<section class="alt"><div class="wrap"><p class="crumbs"><a href="{B}">Início</a> › {s["nome"]}</p><h2>Como funciona o nosso serviço de <em>{s["nome"].lower()}</em></h2><div class="grid g2">{cards}</div></div></section>'
-        p += m.sec_simulador() + m.sec_passos() + sec_guias(B) + m.sec_contato() + m.sec_final() + m.foot()
+        p += m.sec_simulador() + sec_guias(B) + m.sec_contato() + m.sec_final() + m.foot()
         m.write(path.strip("/") + "/index.html", p); urls.append(D + path)
 
     # Guias
@@ -166,7 +166,7 @@ def run(m):
     p += m.hero("Sobre a <em>MS Luz Solar</em>", "Energia solar com a segurança de quem entende de instalação elétrica.", pill="Quem somos")
     p += f'''<section class="alt"><div class="wrap art">
 <h2>Quem somos</h2><p>A MS Luz Solar é a linha de energia solar fotovoltaica da <a href="https://rodrigoxsantos10-del.github.io/msmanutencao/">MS Manutenção Residencial e Industrial</a> (CNPJ 56.964.600/0001-24), empresa de Luziânia-GO especializada em instalações elétricas residenciais, comerciais, industriais e rurais e em instalação de carregadores de carro elétrico (wallbox).</p>
-<h2>Responsável técnico</h2><p>Os projetos são acompanhados por Rodrigo Xavier dos Santos, eletrotécnico registrado no CRT. Antes de instalar o sistema solar, avaliamos também a infraestrutura elétrica do imóvel — quadro, proteção, aterramento e padrão de entrada — para garantir uma instalação segura.</p>
+<h2>Responsável técnico</h2><p>Os projetos são acompanhados por Rodrigo Xavier dos Santos, eletrotécnico registrado no CRT. Antes de instalar o sistema solar, avaliamos também a infraestrutura elétrica do imóvel — quadro, proteção e aterramento — para garantir uma instalação segura.</p>
 <h2>O que fazemos</h2><ul><li>Simulação gratuita a partir da conta de luz</li><li>Projeto e homologação junto à Equatorial Goiás e à Neoenergia Brasília</li><li>Instalação de sistemas on-grid residenciais, comerciais e rurais, em telhado ou solo</li><li>Adequação elétrica do imóvel para receber o sistema</li></ul>
 <h2>Onde atendemos</h2><p>{", ".join(f'<a href="{B}energia-solar-{c["slug"]}/">{c["nome"]}</a>' for c in m.CIDADES)} e Entorno do Distrito Federal.</p>
 <h2>Contato</h2><p>WhatsApp e telefone: <a href="tel:+5561981214135">(61) 98121-4135</a> · Segunda a sexta, das 7h às 19h, e sábado, das 7h às 12h · Instagram <a href="{m.IG}">@msluzsolar</a>.</p></div></section>'''
@@ -189,7 +189,7 @@ def local_block(m, c):
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]}
     return (f'<section><div class="wrap"><div class="grid g2" style="margin-top:0">'
             f'<div class="card"><h3>Energia solar em {c["nome"]}: o que considerar</h3><p>{L["perfil"]}</p></div>'
-            f'<div class="card"><h3>Distribuidora e homologação</h3><p>Em {c["nome"]}, a conexão do sistema é aprovada pela <strong>{dist}</strong>, {ddesc}. Cuidamos de toda a documentação, do pedido de acesso até a troca do medidor.</p></div>'
+            f'<div class="card"><h3>Distribuidora e homologação</h3><p>{"No" if c["slug"]=="jardim-inga-luziania" else "Em"} {c["nome"]}, a conexão do sistema é aprovada pela <strong>{dist}</strong>, {ddesc}. Cuidamos de toda a documentação, do pedido de acesso até a troca do medidor.</p></div>'
             f'<div class="card"><h3>Bairros e regiões atendidas</h3><p>{L["bairros"]}.</p></div>'
             f'<div class="card"><h3>Serviços em {c["nome"]}</h3><p><a href="{m.BASE}energia-solar-residencial/">Residencial</a> · <a href="{m.BASE}energia-solar-para-empresas/">Empresas e comércio</a> · <a href="{m.BASE}energia-solar-rural/">Rural e agronegócio</a></p></div>'
             f'</div><h2 style="margin-top:48px">Dúvidas de quem mora em <em>{c["nome"]}</em></h2><div class="faq">{faq}</div></div></section>'

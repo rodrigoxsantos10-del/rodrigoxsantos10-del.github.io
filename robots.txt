@@ -3,36 +3,58 @@
 
 User-agent: *
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: Googlebot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: Bingbot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: GPTBot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /social/*.json
+Disallow: /social/*.py
 
 Sitemap: https://rodrigoxsantos10-del.github.io/msmanutencao/sitemap.xml
 Sitemap: https://rodrigoxsantos10-del.github.io/msluzsolar/sitemap.xml
