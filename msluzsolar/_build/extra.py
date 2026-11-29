@@ -169,7 +169,7 @@ def run(m):
 <h2>Responsável técnico</h2><p>Os projetos são acompanhados por Rodrigo Xavier dos Santos, eletrotécnico registrado no CRT. Antes de instalar o sistema solar, avaliamos também a infraestrutura elétrica do imóvel — quadro, proteção, aterramento e padrão de entrada — para garantir uma instalação segura.</p>
 <h2>O que fazemos</h2><ul><li>Simulação gratuita a partir da conta de luz</li><li>Projeto e homologação junto à Equatorial Goiás e à Neoenergia Brasília</li><li>Instalação de sistemas on-grid residenciais, comerciais e rurais, em telhado ou solo</li><li>Adequação elétrica do imóvel para receber o sistema</li></ul>
 <h2>Onde atendemos</h2><p>{", ".join(f'<a href="{B}energia-solar-{c["slug"]}/">{c["nome"]}</a>' for c in m.CIDADES)} e Entorno do Distrito Federal.</p>
-<h2>Contato</h2><p>WhatsApp e telefone: <a href="tel:+5561981214135">(61) 98121-4135</a> · Segunda a sábado, das 7h às 19h · Instagram <a href="{m.IG}">@msluzsolar</a>.</p></div></section>'''
+<h2>Contato</h2><p>WhatsApp e telefone: <a href="tel:+5561981214135">(61) 98121-4135</a> · Segunda a sexta, das 7h às 19h, e sábado, das 7h às 12h · Instagram <a href="{m.IG}">@msluzsolar</a>.</p></div></section>'''
     p += m.sec_contato() + m.foot()
     m.write("sobre/index.html", p); urls.append(D + path)
     return urls

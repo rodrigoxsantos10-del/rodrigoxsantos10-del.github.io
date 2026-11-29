@@ -316,7 +316,7 @@ def head(title, desc, path, extra_ld=None):
         "priceRange": "$$", "taxID": "56.964.600/0001-24", "address": {"@type": "PostalAddress", "addressLocality": "Luziânia", "addressRegion": "GO", "addressCountry": "BR"},
         "areaServed": [{"@type": "City", "name": f'{c["nome"]} - {c["uf"]}'} for c in CIDADES],
         "sameAs": [IG, FB],
-        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "07:00", "closes": "19:00"}],
+        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "12:00"}],
         "legalName": "MS Manutenção Residencial e Industrial", "inLanguage": "pt-BR",
         "contactPoint": {"@type": "ContactPoint", "telephone": "+55-61-98121-4135", "contactType": "customer service", "areaServed": ["BR-GO", "BR-DF"], "availableLanguage": "pt-BR"},
         "founder": {"@type": "Person", "name": "Rodrigo Xavier dos Santos", "jobTitle": "Eletrotécnico", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Registro profissional no CRT (Conselho Regional dos Técnicos Industriais)"}},
@@ -364,7 +364,7 @@ def foot():
 <footer><div class="wrap">
 <div><a class="brand" href="{BASE}" style="color:#fff">{LOGO}MS Luz <span>Solar</span></a>
 <p style="margin-top:14px;max-width:360px">Energia solar fotovoltaica para casas, empresas e propriedades rurais no DF e Entorno. Projeto, homologação e instalação.</p></div>
-<div><b>Atendimento</b><a href="{wa('Olá! Vim pelo site da MS Luz Solar.')}" target="_blank" rel="noopener">WhatsApp {PHONE}</a><a href="tel:+5561981214135">Ligar: {PHONE}</a><a href="{IG}" target="_blank" rel="noopener">Instagram @msluzsolar</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><span style="display:block;margin-top:5px">Seg a sáb, 7h às 19h</span></div>
+<div><b>Atendimento</b><a href="{wa('Olá! Vim pelo site da MS Luz Solar.')}" target="_blank" rel="noopener">WhatsApp {PHONE}</a><a href="tel:+5561981214135">Ligar: {PHONE}</a><a href="{IG}" target="_blank" rel="noopener">Instagram @msluzsolar</a><a href="{FB}" target="_blank" rel="noopener">Facebook</a><span style="display:block;margin-top:5px">Seg. a sex. 7h-19h, sáb. 7h-12h</span></div>
 <div><b>Cidades atendidas</b>{cid}</div>
 <div><b>Serviços e guias</b><a href="{BASE}energia-solar-residencial/">Energia solar residencial</a><a href="{BASE}energia-solar-para-empresas/">Energia solar para empresas</a><a href="{BASE}energia-solar-rural/">Energia solar rural</a><a href="{BASE}guia/">Guias de energia solar</a><a href="{BASE}sobre/">Sobre a MS Luz Solar</a><a href="https://rodrigoxsantos10-del.github.io/msmanutencao/">MS Manutenção (instalações elétricas)</a></div>
 <div class="copy">© 2026 MS Luz Solar · CNPJ 56.964.600/0001-24 · Responsável técnico: Rodrigo Xavier dos Santos, Eletrotécnico — registro no CRT · Luziânia-GO · <a style="display:inline" href="{BASE}privacidade.html">Política de Privacidade</a> · <a style="display:inline" href="{BASE}termos.html">Termos de Uso</a> · Estimativas do simulador são aproximadas e não substituem a proposta técnica.</div>
@@ -515,7 +515,7 @@ def main():
 
 - Cidades atendidas: {cidades_txt} e Entorno do DF
 - Contato: WhatsApp e telefone (61) 98121-4135 — https://wa.me/5561981214135
-- Horário: segunda a sábado, 7h às 19h
+- Horário: segunda a sexta, 7h às 19h, e sábado, 7h às 12h
 - Responsável técnico: Rodrigo Xavier dos Santos, eletrotécnico, registro no CRT
 - Instagram: https://www.instagram.com/msluzsolar/
 
