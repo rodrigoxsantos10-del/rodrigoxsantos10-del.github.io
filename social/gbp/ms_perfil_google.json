@@ -29,20 +29,25 @@
       "foto": "social/gbp/midia/post-wallbox-byd.jpg",
       "post": "localPosts/4018129324544437623",
       "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDpFMnM2bUl1S3h2R00wa3JoenJIeldR"
+    },
+    {
+      "data": "2026-11-30",
+      "tema": "troca/reforma de quadro de distribuição com DR e DPS (quadros montados pela MS)",
+      "foto": "social/gbp/midia/post-quadros.jpg",
+      "post": "localPosts/525771585885676195",
+      "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDpiLWd6aWdlaHFxeXFVVUJyc3l4eFFR"
     }
   ],
   "avaliacoes_respondidas": [
     "AbFvOqnXYKExTJYcXsR6XZL1Y4g_NslhJF-4L0dsjurN29RnbydtdZlwLAyZoX0Q4o6yWckNUdDOlw",
     "AbFvOqnyy7o68W9jcMhJWKgNqxn7OjaFBaSw-iNAAYR_UWthaO23ZKmOGuhj90WITM0Zxj4Bk6JfbA",
     "AbFvOqkErUcZYN2tH0CtECOIr7d7dGF6-20WttaHIFR0x76pt3PetJ0R9inwxe-_w55RpxNVzKthbA",
-    "AbFvOqmX64Jg6R0PcUhr_QK2RitMFUiQqesdNcR8U-JQ5P3BGZX0NdqMdUYkq2Iu1EUrrUd-lq7W"
+    "AbFvOqmX64Jg6R0PcUhr_QK2RitMFUiQqesdNcR8U-JQ5P3BGZX0NdqMdUYkq2Iu1EUrrUd-lq7W",
+    "AbFvOqlwoirajyBD2EgCEkyqhnKyZ69Wm3bJkPN6dQWKEvYMqBL2fTMWVFv-9bN3JLRNZ3vNWwLl",
+    "AbFvOqmr8-jzj8A5XLKkB3jT7BJTaBCpRKqgTUiP2ddndMZyKj8tumzT433-e9zofXEpXQWfp7WQyw"
   ],
   "aguardando_aprovacao": [],
   "fila_posts": [
-    {
-      "tema": "troca/reforma de quadro de distribuição com DR e DPS (quadros montados pela MS)",
-      "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/post-quadros.jpg"
-    },
     {
       "tema": "iluminação comercial com painéis de LED (loja/consultório)",
       "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/ms-comercial-paineis-led.jpg"
