@@ -1,0 +1,177 @@
+{
+ "status": "aguardando aprovação do Rodrigo",
+ "semana": "07/12 a 13/12/2026",
+ "obs": "Sexta 11/12 19:00 já tem o Reels R4_quadro agendado (trig_01UuqQyPsJJZThdJS9mLVxPv). Itens do EletriGestor só entram em agenda_eletrigestor.json após aprovação, porque as tarefas diárias de Facebook e TikTok leem esse arquivo.",
+ "eletrigestor": [
+  {
+   "when": "2026-12-07T12:00",
+   "kind": "carousel",
+   "funil": "dor/educação",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C10_retrospectiva_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C10_retrospectiva_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C10_retrospectiva_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C10_retrospectiva_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C10_retrospectiva_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C10_retrospectiva_06.jpg"
+   ],
+   "media_tiktok": [
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T10_retrospectiva_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T10_retrospectiva_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T10_retrospectiva_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T10_retrospectiva_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T10_retrospectiva_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T10_retrospectiva_06.jpg"
+   ],
+   "caption": "Você sabe quanto faturou em 2026? 🤔\n\nNão o que orçou: o que caiu na conta. E quanto ainda ficou na rua? Arrasta e responde as 3 perguntas da retrospectiva do ano 👉\n\nComenta quantas você conseguiu responder de cabeça 👇 Salva para fazer a conta no fim do mês.\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #eletricistaresidencial #eletricistapredial #instalacaoeletrica #eletrica #orcamento #autonomo #gestaofinanceira #appparaeletricista #eletrigestorpro",
+   "caption_tiktok": "Você sabe quanto faturou em 2026? Responde as 3 perguntas 👉\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #autonomo #appparaeletricista #eletrigestorpro"
+  },
+  {
+   "when": "2026-12-08T12:00",
+   "kind": "carousel",
+   "funil": "demonstração",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C11_saldo_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C11_saldo_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C11_saldo_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C11_saldo_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C11_saldo_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C11_saldo_06.jpg"
+   ],
+   "media_tiktok": [
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T11_saldo_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T11_saldo_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T11_saldo_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T11_saldo_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T11_saldo_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T11_saldo_06.jpg"
+   ],
+   "caption": "Serviço parcelado sem confusão 📲\n\nQuadro de R$ 2.400, R$ 800 de entrada e o resto em 2 vezes. Veja como o EletriGestor PRO abate cada pagamento, manda o comprovante e mostra quanto falta receber.\n\nComente APP que eu te mostro funcionando. Manda para um colega que vive cobrando parcela.\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #eletricistaresidencial #eletricistapredial #instalacaoeletrica #eletrica #orcamento #autonomo #gestaofinanceira #appparaeletricista #eletrigestorpro",
+   "caption_tiktok": "Serviço parcelado sem confusão: veja como fica no app 📲\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #autonomo #appparaeletricista #eletrigestorpro"
+  },
+  {
+   "when": "2026-12-09T12:00",
+   "kind": "carousel",
+   "funil": "dor/educação",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_06.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C12_orcamento_audio_07.jpg"
+   ],
+   "media_tiktok": [
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_06.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T12_orcamento_audio_07.jpg"
+   ],
+   "caption": "Orçamento por áudio faz você perder serviço 🎙️❌\n\nO cliente pediu 3 orçamentos e compara. O seu precisa ser fácil de reler, com itens separados, condições e validade. Arrasta e veja o checklist 👉\n\nSalva para usar no próximo orçamento e envia para um colega eletricista.\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #eletricistaresidencial #eletricistapredial #instalacaoeletrica #eletrica #orcamento #autonomo #gestaofinanceira #appparaeletricista #eletrigestorpro",
+   "caption_tiktok": "Orçamento por áudio faz você perder serviço. Salva o checklist ✅\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #autonomo #appparaeletricista #eletrigestorpro"
+  },
+  {
+   "when": "2026-12-10T12:00",
+   "kind": "carousel",
+   "funil": "demonstração",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C13_fim_do_mes_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C13_fim_do_mes_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C13_fim_do_mes_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C13_fim_do_mes_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C13_fim_do_mes_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C13_fim_do_mes_06.jpg"
+   ],
+   "media_tiktok": [
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T13_fim_do_mes_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T13_fim_do_mes_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T13_fim_do_mes_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T13_fim_do_mes_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T13_fim_do_mes_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T13_fim_do_mes_06.jpg"
+   ],
+   "caption": "O fim do mês em uma tela 📊\n\nQuanto entrou, quanto falta receber, quem está te devendo e o lucro de verdade. Sem somar caderno, sem planilha.\n\nQuer essa tela no seu celular? Comente APP 👇 Salva e manda para um colega autônomo.\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #eletricistaresidencial #eletricistapredial #instalacaoeletrica #eletrica #orcamento #autonomo #gestaofinanceira #appparaeletricista #eletrigestorpro",
+   "caption_tiktok": "O fim do mês do eletricista em uma tela 📊\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #autonomo #appparaeletricista #eletrigestorpro"
+  },
+  {
+   "when": "2026-12-12T12:00",
+   "kind": "carousel",
+   "funil": "prova/autoridade",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C14_rodrigo_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C14_rodrigo_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C14_rodrigo_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C14_rodrigo_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C14_rodrigo_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C14_rodrigo_06.jpg"
+   ],
+   "media_tiktok": [
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T14_rodrigo_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T14_rodrigo_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T14_rodrigo_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T14_rodrigo_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T14_rodrigo_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T14_rodrigo_06.jpg"
+   ],
+   "caption": "Sou eletricista e criei um app para eletricista ⚡\n\nEu vivo o mesmo dia que você: visita, obra, material e pagamento \"para semana que vem\". App genérico não entendia entrada, parcela e taxa de visita. Então eu fiz o EletriGestor PRO.\n\nTem dúvida sobre o app? Pergunta aqui nos comentários que eu respondo pessoalmente 👇\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #eletricistaresidencial #eletricistapredial #instalacaoeletrica #eletrica #orcamento #autonomo #gestaofinanceira #appparaeletricista #eletrigestorpro",
+   "caption_tiktok": "Sou eletricista e criei um app para eletricista ⚡\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #autonomo #appparaeletricista #eletrigestorpro"
+  },
+  {
+   "when": "2026-12-13T12:00",
+   "kind": "carousel",
+   "funil": "oferta",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C15_oferta_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C15_oferta_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C15_oferta_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C15_oferta_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C15_oferta_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/semana3/C15_oferta_06.jpg"
+   ],
+   "media_tiktok": [
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T15_oferta_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T15_oferta_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T15_oferta_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T15_oferta_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T15_oferta_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/tiktok-semana3/T15_oferta_06.jpg"
+   ],
+   "caption": "Menos de R$ 1,40 por dia para ter o controle do seu dinheiro 💰\n\nA licença anual do EletriGestor PRO custa R$ 497 por ano. Uma única parcela de R$ 500 esquecida já custa mais que isso.\n\n✅ Orçamento em PDF no WhatsApp\n✅ Pagamentos e saldo de cada serviço\n✅ Comprovante para o cliente\n✅ Quem te deve e quanto\n✅ Faturamento e lucro do mês\n\nComece 2027 organizado. Compra segura pela Hotmart. Link na bio 👉 @eletrigestor.pro\n\nManda para um colega que ainda controla tudo no caderno.\n\n#eletricista #eletricistaprofissional #eletricistaresidencial #eletricistapredial #instalacaoeletrica #eletrica #orcamento #autonomo #gestaofinanceira #appparaeletricista #eletrigestorpro",
+   "caption_tiktok": "Menos de R$ 1,40 por dia para controlar seu dinheiro 💰\n\nLink na bio 👉 @eletrigestor.pro\n\n#eletricista #eletricistaprofissional #autonomo #appparaeletricista #eletrigestorpro"
+  }
+ ],
+ "ms": [
+  {
+   "when": "2026-12-08T19:30",
+   "kind": "carousel",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_06.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS5_wallbox_etapas_07.jpg"
+   ],
+   "caption": "Como é uma instalação de wallbox bem feita 🚗⚡\n\nVisita técnica, dimensionamento, circuito exclusivo, proteção e aterramento, testes e entrega. São as etapas que seguimos em cada instalação, de acordo com a NBR 5410 e a NBR 17019.\n\nNas fotos, instalações reais da MS. Responsável técnico registrado no CRT, com emissão de TRT.\n\n👉 Comente WALLBOX ou chame no WhatsApp (61) 98121-4135.\n📍 Luziânia, Jardim Ingá, Valparaíso, Cidade Ocidental e DF.\n\nSalve este post e envie para quem vai comprar um carro elétrico.\n\n#eletricistaemluziania #luzianiago #entornodf #msmanutencao #wallbox #carregadorveicular #carroeletrico #instalacaowallbox #mobilidadeeletrica"
+  },
+  {
+   "when": "2026-12-12T10:00",
+   "kind": "carousel",
+   "media": [
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_01.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_02.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_03.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_04.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_05.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_06.jpg",
+    "https://rodrigoxsantos10-del.github.io/social/ms-semana3/MS6_conexoes_07.jpg"
+   ],
+   "caption": "Por que um quadro elétrico pega fogo? 🔥\n\nNa maioria dos casos, começa em uma conexão mal apertada: ela aquece todos os dias, resseca a isolação e piora sem aparecer. Arrasta para ver os sinais de alerta e como evitar 👉\n\nCheiro de queimado, disjuntor quente ou desarmando? Não espere.\n\n👉 Comente QUADRO ou chame no WhatsApp (61) 98121-4135.\n📍 Luziânia, Jardim Ingá, Valparaíso, Cidade Ocidental e DF.\n\nSalve e envie para alguém que precisa revisar o quadro de casa.\n\n#eletricistaemluziania #luzianiago #entornodf #msmanutencao #quadrodedistribuicao #segurancaeletrica #manutencaoeletrica #instalacaoeletrica #eletricista"
+  }
+ ]
+}

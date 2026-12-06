@@ -1,0 +1,69 @@
+[
+ {"id": "C10_retrospectiva", "id_tt": "T10_retrospectiva", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Retrospectiva 2026", "title": "Quanto você *faturou* em 2026?", "sub": "Se você precisou chutar, este post é para você."},
+  {"kind": "item", "n": "1", "t": "Quanto entrou de verdade?", "d": "Não o que você orçou. O que *caiu na conta* depois de material e deslocamento."},
+  {"kind": "item", "n": "2", "t": "Quanto ficou na rua?", "d": "Entrada paga, resto \"para o mês que vem\". Somando tudo, *quanto ainda falta receber*?"},
+  {"kind": "item", "n": "3", "t": "Qual serviço deu mais lucro?", "d": "Quadro, chuveiro, obra, manutenção. Sem anotar, você não sabe *onde vale a pena focar*."},
+  {"kind": "stat", "big": "2027", "t": "Comece o ano com os números", "d": "Quem sabe quanto fatura **cobra melhor** e para de trabalhar no escuro."},
+  {"kind": "cta", "t": "Conseguiu responder as 3?", "d": "Comente quantas você sabe de cabeça. Salve para fazer a conta no fim do mês.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C11_saldo", "id_tt": "T11_saldo", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Na prática", "title": "Serviço parcelado *sem confusão*", "sub": "Veja como fica no EletriGestor PRO."},
+  {"kind": "item", "n": "1", "t": "Orçamento aprovado", "d": "Quadro novo: R$ 2.400. Cliente paga *R$ 800 de entrada* e o resto em 2 vezes."},
+  {"kind": "item", "n": "2", "t": "Registre a entrada", "d": "Lançou os R$ 800, o app abate do total e mostra o saldo: *R$ 1.600 a receber*."},
+  {"kind": "item", "n": "3", "t": "Comprovante no WhatsApp", "d": "O cliente recebe o comprovante de cada pagamento. Ninguém esquece o que já foi pago."},
+  {"kind": "item", "n": "4", "t": "Parcela paga, saldo atualizado", "d": "A cada pagamento o saldo cai. Quando zera, *o serviço está quitado*."},
+  {"kind": "cta", "t": "Quer ver funcionando?", "d": "Comente *APP* que eu te mostro. Envie para um colega que vive cobrando parcela.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C12_orcamento_audio", "id_tt": "T12_orcamento_audio", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Orçamento", "title": "Orçamento por *áudio* faz você perder serviço", "sub": "O cliente não escuta duas vezes. Ele compara."},
+  {"kind": "item", "n": "1", "t": "Áudio some na conversa", "d": "O cliente pediu 3 orçamentos. O seu é o único que ele *não consegue reler*."},
+  {"kind": "item", "n": "2", "t": "Sem itens, parece caro", "d": "\"Fica R$ 900\" assusta. Serviço, material e mão de obra separados *mostram o valor*."},
+  {"kind": "item", "n": "3", "t": "Sem condições, vira briga", "d": "Escreva prazo, forma de pagamento e o que *não* está incluso. Evita discussão no final."},
+  {"kind": "item", "n": "4", "t": "Sem validade, ele some", "d": "\"Válido por 7 dias\" faz o cliente decidir. Sem prazo, ele deixa para depois."},
+  {"kind": "list", "t": "Orçamento que fecha tem:", "items": ["Seus dados e do cliente", "Itens com valor separado", "Forma de pagamento", "Prazo e validade"]},
+  {"kind": "cta", "t": "Salve para o próximo orçamento", "d": "No EletriGestor PRO ele sai em PDF, pronto para mandar no WhatsApp.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C13_fim_do_mes", "id_tt": "T13_fim_do_mes", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Por dentro do app", "title": "O fim do mês em *uma tela*", "sub": "Sem somar caderno, sem planilha."},
+  {"kind": "stat", "big": "Entrou", "t": "Quanto você recebeu", "d": "Todos os pagamentos do mês, de entrada a parcela, *somados para você*."},
+  {"kind": "stat", "big": "Falta", "t": "Quanto ainda vai entrar", "d": "Saldo de cada serviço em aberto. Você sabe *quanto tem a receber*."},
+  {"kind": "stat", "big": "Deve", "t": "Quem está te devendo", "d": "Nome do cliente e valor. Fica fácil cobrar *sem esquecer ninguém*."},
+  {"kind": "stat", "big": "Lucro", "t": "O que sobrou de verdade", "d": "Faturamento e lucro do mês para decidir preço e investimento."},
+  {"kind": "cta", "t": "Quer essa tela no seu celular?", "d": "Comente *APP*. Salve e mande para um colega autônomo.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C14_rodrigo", "id_tt": "T14_rodrigo", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Quem está por trás do app", "title": "Eletricista que criou um app para *eletricista*", "sub": "Rodrigo · eletrotécnico em Luziânia-GO"},
+  {"kind": "item", "t": "Eu vivo o mesmo dia que você", "d": "Visita, quadro, obra, material, cliente pedindo desconto e pagamento *\"para semana que vem\"*."},
+  {"kind": "item", "t": "App genérico não serviu", "d": "Planilha e app de loja não entendem entrada, parcela, taxa de visita e serviço *em andamento*."},
+  {"kind": "item", "t": "Então eu fiz o meu", "d": "O EletriGestor PRO junta o que eu uso na rua: *orçamento, pagamentos, comprovante e quem deve*."},
+  {"kind": "item", "t": "Feito para usar no celular", "d": "Entre um serviço e outro, sem computador e sem complicação."},
+  {"kind": "cta", "t": "Feito por eletricista, para eletricista.", "d": "Tem dúvida? Pergunte nos comentários que eu respondo.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C15_oferta", "id_tt": "T15_oferta", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Licença anual", "title": "Menos de *R$ 1,40* por dia", "sub": "Para nunca mais perder o controle do seu dinheiro."},
+  {"kind": "stat", "big": "R$ 497", "t": "por ano", "d": "Licença anual do EletriGestor PRO. Dividido por 365 dias, dá *menos de R$ 1,40 por dia*."},
+  {"kind": "list", "t": "O que você leva", "items": ["Orçamento em PDF no WhatsApp", "Pagamentos e saldo de cada serviço", "Comprovante para o cliente", "Quem te deve e quanto", "Faturamento e lucro do mês"]},
+  {"kind": "item", "t": "Faça a conta", "d": "Uma única parcela de R$ 500 esquecida já custa *mais que a licença do ano inteiro*."},
+  {"kind": "item", "t": "Comece 2027 organizado", "d": "Assine agora e feche dezembro já com seus serviços e pagamentos no app."},
+  {"kind": "cta", "t": "Garanta sua licença anual", "d": "Compra segura pela Hotmart.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "MS5_wallbox_etapas", "brand": "ms", "slides": [
+  {"kind": "cover", "photo": "/home/claude/rodrigoxsantos10-del.github.io/social/gbp/midia/post-wallbox-byd.jpg", "tag": "Wallbox", "title": "Como é uma instalação de *wallbox* bem feita", "sub": "As etapas que seguimos em cada serviço."},
+  {"kind": "item", "n": "1", "t": "Visita técnica", "d": "Avaliamos o padrão de alimentação da casa, a carga disponível, o quadro e o trajeto até a vaga."},
+  {"kind": "item", "n": "2", "t": "Dimensionamento", "d": "Cabo, disjuntor e DR definidos pela potência do carregador e pela distância, conforme NBR 5410 e NBR 17019."},
+  {"kind": "item", "n": "3", "t": "Circuito exclusivo", "d": "O carregador ganha circuito próprio, saindo do quadro, sem dividir carga com tomadas ou chuveiro."},
+  {"kind": "item", "n": "4", "t": "Proteção e aterramento", "d": "DR e disjuntor dedicados, DPS e aterramento verificado. É o que protege o carro e quem está na garagem."},
+  {"kind": "photo", "photo": "/home/claude/rodrigoxsantos10-del.github.io/social/gbp/midia/post-wallbox-chint.jpg", "t": "Testes e entrega", "d": "Medições, teste de carga com o veículo e orientação de uso. Responsável técnico registrado no CRT, com emissão de TRT."},
+  {"kind": "cta", "t": "Vai instalar um wallbox?", "d": "Comente *WALLBOX* ou chame no WhatsApp (61) 98121-4135.", "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"}
+ ]},
+ {"id": "MS6_conexoes", "brand": "ms", "slides": [
+  {"kind": "cover", "photo": "/home/claude/rodrigoxsantos10-del.github.io/social/gbp/midia/post-quadros.jpg", "tag": "Segurança elétrica", "title": "Por que um *quadro elétrico* pega fogo?", "sub": "Na maioria dos casos, começa em uma conexão."},
+  {"kind": "item", "n": "1", "t": "Conexão frouxa esquenta", "d": "Um terminal mal apertado aumenta a resistência no ponto de contato. Com corrente passando, ele aquece todos os dias."},
+  {"kind": "item", "n": "2", "t": "O aquecimento se acumula", "d": "O calor resseca a isolação, oxida o contato e afrouxa ainda mais a conexão. O problema cresce sem aparecer."},
+  {"kind": "item", "n": "3", "t": "Sinais de alerta", "d": "Cheiro de queimado, disjuntor quente ao toque, marcas escuras no quadro, luz piscando ou disjuntor desarmando."},
+  {"kind": "item", "n": "4", "t": "Como evitar", "d": "Aperto com torque indicado pelo fabricante, terminais adequados ao cabo e componentes dimensionados para a carga."},
+  {"kind": "item", "n": "5", "t": "Revisão preventiva", "d": "Reaperto, inspeção visual e medições no quadro identificam o ponto quente antes de virar prejuízo."},
+  {"kind": "cta", "t": "Seu quadro tem algum desses sinais?", "d": "Comente *QUADRO* ou chame no WhatsApp (61) 98121-4135.", "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"}
+ ]}
+]
