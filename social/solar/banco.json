@@ -448,5 +448,223 @@
    }
   ],
   "caption": "❓ Tem dúvida sobre energia solar? Você não está sozinho.\n\nReunimos as 4 perguntas que mais recebemos no WhatsApp. Se a sua não está aqui, comenta que a gente responde 👇\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S15_manutencao",
+  "cover": {
+   "tag": "Manutenção",
+   "title": "Energia solar dá *trabalho* para manter?",
+   "sub": "Menos do que você imagina."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "Limpeza das placas",
+    "d": "Água e pano macio ou escova suave, **sem produtos abrasivos**. Em muitos casos, 1 a 2 vezes por ano."
+   },
+   {
+    "kind": "item",
+    "t": "Acompanhe pelo app",
+    "d": "A maioria dos inversores permite **monitorar a geração** pelo celular, todos os dias."
+   },
+   {
+    "kind": "item",
+    "t": "Sem peças girando",
+    "d": "O sistema **não tem partes móveis**, o que reduz desgaste e manutenção."
+   },
+   {
+    "kind": "item",
+    "t": "Inspeção técnica",
+    "d": "Uma revisão periódica de conexões e estrutura **mantém o sistema rendendo** por anos."
+   }
+  ],
+  "caption": "🧽 \"Placa solar dá muita manutenção?\" Essa é uma das perguntas que mais ouvimos.\n\nA resposta: é simples. Limpeza periódica, acompanhamento da geração pelo celular e uma inspeção de vez em quando já mantêm o sistema rendendo bem.\n\nVocê sabia que dá para acompanhar a geração pelo celular?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S16_creditos",
+  "cover": {
+   "tag": "Créditos de energia",
+   "title": "Para onde vai a energia que *sobra*?",
+   "sub": "Ela vira crédito na sua conta."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "De dia, sobra",
+    "d": "Quando o sistema gera mais do que você consome, o excedente **vai para a rede** da distribuidora."
+   },
+   {
+    "kind": "item",
+    "t": "Vira crédito",
+    "d": "Essa energia é registrada e **abatida do seu consumo** — à noite ou em meses de menos sol."
+   },
+   {
+    "kind": "stat",
+    "big": "60 meses",
+    "t": "de validade dos créditos",
+    "d": "Pela regra atual, os créditos podem ser usados em **até 5 anos**."
+   },
+   {
+    "kind": "item",
+    "t": "Também em outro imóvel",
+    "d": "Créditos podem abater a conta de **outra unidade no mesmo CPF/CNPJ**, na mesma distribuidora."
+   }
+  ],
+  "caption": "⚡ Seu sistema solar gera mais do que você usa durante o dia. E aí, essa energia se perde?\n\nNão! O excedente vai para a rede e vira crédito, que abate seu consumo à noite, em dias nublados ou até em outro imóvel no seu nome.\n\nVocê já conhecia o sistema de créditos de energia?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S17_nublado",
+  "cover": {
+   "tag": "Dúvida comum",
+   "title": "Energia solar funciona em *dia nublado*?",
+   "sub": "Funciona — e o sistema é pensado para isso."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "Gera mesmo com nuvem",
+    "d": "A placa usa a **luz do sol**, não o calor. Em dias nublados a geração cai, mas não para."
+   },
+   {
+    "kind": "item",
+    "t": "Conta é na média",
+    "d": "O sistema é dimensionado pela **média de geração do ano**, não por um único dia."
+   },
+   {
+    "kind": "item",
+    "t": "Créditos equilibram",
+    "d": "O que sobra nos dias de sol forte vira **crédito para os dias de menos sol**."
+   },
+   {
+    "kind": "item",
+    "t": "Região favorecida",
+    "d": "O **Centro-Oeste** tem boa incidência solar ao longo do ano, o que favorece a geração no DF e Entorno."
+   }
+  ],
+  "caption": "🌥️ Época de chuva chegou. E a energia solar, como fica?\n\nA geração diminui em dias nublados, mas não para. E como o sistema é dimensionado pela média do ano, os dias de sol forte compensam os de céu fechado, com os créditos de energia.\n\nEssa era uma dúvida sua também?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S18_dimensionar",
+  "cover": {
+   "tag": "Projeto",
+   "title": "Como descobrimos o *tamanho ideal* do seu sistema",
+   "sub": "Nem maior, nem menor do que você precisa."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "Histórico de consumo",
+    "d": "Analisamos o consumo em **kWh dos últimos meses** na sua conta de luz."
+   },
+   {
+    "kind": "item",
+    "t": "Local de instalação",
+    "d": "Orientação, inclinação e sombras do telhado ou terreno **influenciam a geração**."
+   },
+   {
+    "kind": "item",
+    "t": "Planos futuros",
+    "d": "Vai comprar ar-condicionado, piscina ou carro elétrico? Isso **entra no cálculo**."
+   },
+   {
+    "kind": "item",
+    "t": "Sistema sob medida",
+    "d": "Com esses dados, definimos **quantas placas e qual inversor** atendem você."
+   }
+  ],
+  "caption": "📐 Sistema solar não é \"tamanho único\".\n\nUm sistema pequeno demais não traz a economia esperada. Um grande demais custa mais do que precisa. Por isso o projeto começa pela sua conta de luz e pelo seu local de instalação.\n\nVocê pretende aumentar seu consumo nos próximos anos?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S19_arcondicionado",
+  "cover": {
+   "tag": "Calor no DF",
+   "title": "Ar-condicionado ligado *sem medo* da conta",
+   "sub": "O sol que esquenta também gera energia."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "Vilão da conta",
+    "d": "Ar-condicionado está entre os aparelhos que **mais pesam na conta** em dias quentes."
+   },
+   {
+    "kind": "item",
+    "t": "Sol e calor juntos",
+    "d": "Os dias de mais sol costumam ser os mais quentes: a **geração acompanha a demanda**."
+   },
+   {
+    "kind": "item",
+    "t": "Planeje no projeto",
+    "d": "Se pretende instalar ou usar mais o ar, isso pode ser **considerado no dimensionamento**."
+   },
+   {
+    "kind": "item",
+    "t": "Conforto com economia",
+    "d": "Com energia solar, em muitos casos dá para usar o ar com **muito menos impacto no bolso**."
+   }
+  ],
+  "caption": "🌡️ Calor no DF e Entorno, ar-condicionado ligado... e a conta de luz lá em cima.\n\nCom energia solar, o mesmo sol que esquenta a casa gera a energia que você consome. Planejando bem o sistema, dá para ter conforto sem levar susto no fim do mês.\n\nQuantos aparelhos de ar-condicionado você tem em casa ou na empresa?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S20_marcolegal",
+  "cover": {
+   "tag": "Regras atuais",
+   "title": "Ainda vale a pena depois do *marco legal*?",
+   "sub": "Entenda a Lei 14.300 sem complicação."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "O que mudou",
+    "d": "A Lei 14.300/2022 criou regras para a geração própria, com **cobrança gradual do “Fio B”** para novos sistemas."
+   },
+   {
+    "kind": "item",
+    "t": "O que é o Fio B",
+    "d": "É uma parte da tarifa que remunera o **uso da rede da distribuidora** sobre a energia compensada."
+   },
+   {
+    "kind": "item",
+    "t": "Impacto real",
+    "d": "Ela afeta **só uma parte** da energia injetada na rede, não a que você consome na hora."
+   },
+   {
+    "kind": "item",
+    "t": "Conclusão",
+    "d": "Em muitos casos, a energia solar **segue com retorno atrativo**. A simulação mostra os números do seu caso."
+   }
+  ],
+  "caption": "⚖️ \"Ouvi dizer que energia solar não compensa mais por causa da nova lei.\" Será?\n\nA Lei 14.300 trouxe uma cobrança gradual sobre parte da energia que você injeta na rede. Mas a energia consumida na hora não é afetada, e em muitos casos o investimento continua valendo muito a pena.\n\nO melhor jeito de saber é com os números da sua conta. Já fez a sua simulação?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
+ },
+ {
+  "id": "S21_inversor",
+  "cover": {
+   "tag": "Por dentro do sistema",
+   "title": "Inversor: o *cérebro* da energia solar",
+   "sub": "Entenda o equipamento que faz tudo funcionar."
+  },
+  "slides": [
+   {
+    "kind": "item",
+    "t": "Converte a energia",
+    "d": "As placas geram **corrente contínua**. O inversor transforma em **corrente alternada**, a da sua tomada."
+   },
+   {
+    "kind": "item",
+    "t": "Garante segurança",
+    "d": "Se a rede cair, ele **desliga a injeção** automaticamente, protegendo técnicos e equipamentos."
+   },
+   {
+    "kind": "item",
+    "t": "Mostra os resultados",
+    "d": "Muitos modelos enviam dados para um **app de monitoramento** em tempo real."
+   },
+   {
+    "kind": "item",
+    "t": "Escolha faz diferença",
+    "d": "Marca, garantia e assistência técnica no Brasil **pesam na durabilidade** do sistema."
+   }
+  ],
+  "caption": "🧠 Todo mundo fala das placas, mas quem faz a energia solar funcionar é o inversor.\n\nEle converte a energia gerada para uso na sua casa ou empresa, cuida da segurança da instalação e permite acompanhar a geração pelo celular.\n\nNa hora de orçar, você compara a marca do inversor ou só o preço?\n\n📲 Simulação gratuita: mande uma foto da sua conta de luz no WhatsApp (61) 98121-4135.\n\n#energiasolar #energiasolarfotovoltaica #painelsolar #economiadeenergia #contadeluz #sustentabilidade #energialimpa #luziania #brasilia #df #goias #entornodf #msluzsolar"
  }
 ]
