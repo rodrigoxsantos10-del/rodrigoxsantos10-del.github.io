@@ -1,0 +1,413 @@
+[
+ {
+  "id": "C22_papai_noel",
+  "id_tt": "T22_papai_noel",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Cartinha de Natal",
+    "title": "Querido Papai Noel, sou *eletricista*...",
+    "sub": "Este ano eu só quero 4 coisas."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Cliente que paga no dia",
+    "d": "Sem \"te passo semana que vem\" e sem *sumir depois do serviço pronto*."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Orçamento sem pechincha",
+    "d": "Itens separados, valor justo e o cliente *entendendo o que está pagando*."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Saber quem ainda me deve",
+    "d": "Nome, valor e data. Sem procurar em *conversa antiga de WhatsApp*."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Fechar o mês sabendo o lucro",
+    "d": "Não só o que entrou. *O que sobrou* depois de material e combustível."
+   },
+   {
+    "kind": "stat",
+    "big": "Spoiler",
+    "t": "O Papai Noel não faz isso por você",
+    "d": "Mas dá para resolver *antes de janeiro*, com o celular que você já tem."
+   },
+   {
+    "kind": "cta",
+    "t": "Qual pedido é o seu?",
+    "d": "Comente o número: 1, 2, 3 ou 4. Envie para um colega eletricista.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C23_antes_depois",
+  "id_tt": "T23_antes_depois",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Antes e depois",
+    "title": "Do caderno para o *app*",
+    "sub": "Mesmo eletricista, mesmos serviços. Outra organização."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Orçamento",
+    "d": "Antes: áudio que some na conversa.\n**Depois: PDF com itens e validade, direto no WhatsApp.**"
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Serviço parcelado",
+    "d": "Antes: conta de cabeça.\n**Depois: entrada lançada e saldo calculado na hora.**"
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Cobrança",
+    "d": "Antes: \"acho que o fulano ainda deve\".\n**Depois: lista de quem deve, com nome e valor.**"
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Fim do mês",
+    "d": "Antes: chute.\n**Depois: quanto entrou, quanto falta e o lucro em uma tela.**"
+   },
+   {
+    "kind": "cta",
+    "t": "Qual \"antes\" é o seu hoje?",
+    "d": "Comente *APP* que eu te mostro o depois. Salve este post.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C24_so_uma_tomada",
+  "id_tt": "T24_so_uma_tomada",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Todo eletricista já ouviu",
+    "title": "\"É *só uma tomadinha*\"",
+    "sub": "E quando você vê, virou meio dia de serviço sem cobrar."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Começa pequeno",
+    "d": "Uma tomada. Depois \"já que você está aqui\", o chuveiro. Depois *a lâmpada da área*."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "O preço fica no primeiro pedido",
+    "d": "Você cobra a tomada e entrega três serviços. *O resto sai de graça.*"
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Combine antes de começar",
+    "d": "\"Esse é outro serviço, fica a mais.\" Dito na hora, *ninguém reclama depois*."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Registre o adicional",
+    "d": "Coloque no orçamento ou lance como serviço extra. *O que não está escrito vira favor.*"
+   },
+   {
+    "kind": "stat",
+    "big": "Extra",
+    "t": "não é favor",
+    "d": "É tempo, ferramenta, material e risco. **Cobre como serviço.**"
+   },
+   {
+    "kind": "cta",
+    "t": "Qual foi o maior \"só uma\" que já te pediram?",
+    "d": "Conta nos comentários. Envie para o colega que sempre faz de graça.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C25_orcamento_celular",
+  "id_tt": "T25_orcamento_celular",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Na prática",
+    "title": "Orçamento pronto *na frente do cliente*",
+    "sub": "Como fica no EletriGestor PRO, passo a passo."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Escolha o cliente",
+    "d": "Nome e telefone no app. *Sem procurar em conversa antiga.*"
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Lance os itens",
+    "d": "Mão de obra e material separados. O cliente *entende o que está pagando*."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Gere o PDF",
+    "d": "Orçamento com itens, total e *validade*. Cara de empresa, não de rascunho."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Envie no WhatsApp",
+    "d": "Direto do celular. *Nada de áudio que se perde na conversa.*"
+   },
+   {
+    "kind": "item",
+    "n": "5",
+    "t": "Aprovou? Vira serviço",
+    "d": "Lance a entrada e o app mostra *o saldo que falta receber*."
+   },
+   {
+    "kind": "cta",
+    "t": "Quer ver funcionando?",
+    "d": "Comente *ORÇAMENTO* que eu te mostro. Salve e envie para um colega.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C26_meu_2026",
+  "id_tt": "T26_meu_2026",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Retrospectiva",
+    "title": "Achei que não tinha feito *nada* em 2026",
+    "sub": "Aí olhei o que eu construí entre um serviço e outro."
+   },
+   {
+    "kind": "item",
+    "t": "Trabalhei na rua o ano todo",
+    "d": "Quadro, chuveiro, wallbox e manutenção em Luziânia e região. *Eletricista de verdade, todo dia.*"
+   },
+   {
+    "kind": "item",
+    "t": "Cansei de perder dinheiro no papel",
+    "d": "Parcela esquecida, orçamento no áudio, cliente que *\"jurava que já tinha pago\"*."
+   },
+   {
+    "kind": "item",
+    "t": "Criei o EletriGestor PRO",
+    "d": "Orçamento, pagamentos, comprovante e quem deve. *Tudo no celular.*"
+   },
+   {
+    "kind": "item",
+    "t": "Agora ele está disponível para você",
+    "d": "Feito por quem vive o mesmo dia que você e *usado no meu próprio serviço*."
+   },
+   {
+    "kind": "cta",
+    "t": "Feito por eletricista, para eletricista.",
+    "d": "Pergunte qualquer coisa nos comentários. Eu mesmo respondo.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C27_janeiro",
+  "id_tt": "T27_janeiro",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Organização",
+    "title": "Dezembro entra dinheiro. *Janeiro cobra.*",
+    "sub": "Autônomo que não se organiza agora começa o ano no aperto."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "Janeiro tem conta pesada",
+    "d": "IPVA, IPTU, material escolar e as contas fixas. *Tudo junto*, e com menos serviço entrando."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Separe uma parte de cada serviço",
+    "d": "A cada pagamento recebido, *guarde uma parte* antes de gastar."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Cobre o que está na rua",
+    "d": "Saldo em aberto é dinheiro de janeiro. *Cobre agora*, antes da virada."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Saiba quanto entrou em dezembro",
+    "d": "Com o total na mão, você sabe *quanto pode gastar* sem susto."
+   },
+   {
+    "kind": "cta",
+    "t": "Salve para não esquecer",
+    "d": "Comente *JANEIRO* se você já separa. Envie para um colega autônomo.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "C28_oferta",
+  "id_tt": "T28_oferta",
+  "brand": "eg",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Licença anual",
+    "title": "Comece 2027 *organizado*",
+    "sub": "EletriGestor PRO: o app de gestão feito para eletricista."
+   },
+   {
+    "kind": "stat",
+    "big": "R$ 497",
+    "t": "por ano",
+    "d": "Dividido por 365 dias, dá *menos de R$ 1,40 por dia*."
+   },
+   {
+    "kind": "list",
+    "t": "O que você leva",
+    "items": [
+     "Orçamento em PDF para o WhatsApp",
+     "Entrada, parcelas e saldo",
+     "Comprovante para o cliente",
+     "Lista de quem te deve",
+     "Faturamento e lucro do mês"
+    ]
+   },
+   {
+    "kind": "item",
+    "t": "Faça a conta",
+    "d": "Um único pagamento esquecido já custa *mais que o ano inteiro de licença*."
+   },
+   {
+    "kind": "cta",
+    "t": "Garanta sua licença anual",
+    "d": "Compra segura pela Hotmart.",
+    "btn": "Link na bio · @eletrigestor.pro"
+   }
+  ]
+ },
+ {
+  "id": "MS9_wallbox_carro_novo",
+  "brand": "ms",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Ganhou carro elétrico?",
+    "title": "Carro elétrico novo? Antes de carregar em casa, *leia isto*",
+    "sub": "O que avaliar para instalar o wallbox com segurança."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "A instalação comporta?",
+    "d": "O carregador é uma carga alta e contínua. Avaliamos a *carga disponível* e o quadro antes de instalar."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Circuito exclusivo",
+    "d": "O wallbox precisa de circuito próprio, com cabos dimensionados *conforme a NBR 5410*."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Proteções no quadro",
+    "d": "Disjuntor dedicado, *DR* e DPS, seguindo o fabricante e a NBR 17019."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Aterramento",
+    "d": "Sem aterramento adequado, o carregador pode *bloquear a recarga* e o risco de choque aumenta."
+   },
+   {
+    "kind": "photo",
+    "photo": "gbp/midia/post-wallbox-byd.jpg",
+    "t": "Wallbox instalado pela MS",
+    "d": "Responsável técnico com registro no CRT e emissão de *TRT* do serviço."
+   },
+   {
+    "kind": "cta",
+    "t": "Vai instalar o seu?",
+    "d": "Comente *WALLBOX* ou chame no WhatsApp para agendar a visita técnica.",
+    "btn": "WhatsApp (61) 98121-4135",
+    "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"
+   }
+  ]
+ },
+ {
+  "id": "MS10_ar_condicionado",
+  "brand": "ms",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Calor chegou",
+    "title": "Ar-condicionado novo? *Comece pela elétrica*",
+    "sub": "O que avaliar antes de ligar o aparelho."
+   },
+   {
+    "kind": "item",
+    "n": "1",
+    "t": "A instalação comporta?",
+    "d": "Ar-condicionado é carga alta e de uso prolongado. Avaliamos o quadro e a *carga disponível* antes de ligar."
+   },
+   {
+    "kind": "item",
+    "n": "2",
+    "t": "Circuito exclusivo",
+    "d": "Cada aparelho em circuito próprio, com cabos dimensionados *conforme a NBR 5410* e a potência do fabricante."
+   },
+   {
+    "kind": "item",
+    "n": "3",
+    "t": "Proteção correta",
+    "d": "Disjuntor dimensionado para o circuito. Disjuntor desarmando ou cabo esquentando é *sinal de alerta*."
+   },
+   {
+    "kind": "item",
+    "n": "4",
+    "t": "Aterramento e conexões",
+    "d": "Ligação firme e aterrada, sem emenda improvisada, *extensão ou benjamim*."
+   },
+   {
+    "kind": "photo",
+    "photo": "gbp/midia/post-quadros.jpg",
+    "t": "Quadro organizado",
+    "d": "Cada circuito identificado e com sua proteção: *mais segurança* e manutenção simples."
+   },
+   {
+    "kind": "cta",
+    "t": "Vai instalar o seu?",
+    "d": "Comente *AR* ou chame no WhatsApp para avaliar a parte elétrica.",
+    "btn": "WhatsApp (61) 98121-4135",
+    "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"
+   }
+  ]
+ }
+]
