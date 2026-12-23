@@ -165,6 +165,13 @@
       "post": "localPosts/2527071682966834366",
       "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDpWMGFUdVc3bnMzYzQ3aVdfSGF0ZHFn",
       "video_media": "media/CIABIhDF6067_p9AAvX_va54EzMP"
+    },
+    {
+      "data": "2026-12-23",
+      "tema": "Iluminação comercial com painéis de LED (loja)",
+      "foto": "social/gbp/midia/ms-comercial-paineis-led.jpg",
+      "post": "localPosts/3467695167219559314",
+      "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDp1MDlPZnZMNEpoUUNvWnZNNjFfRml3"
     }
   ],
   "avaliacoes_respondidas": [
@@ -177,10 +184,6 @@
   ],
   "aguardando_aprovacao": [],
   "fila_posts": [
-    {
-      "tema": "iluminação comercial com painéis de LED (loja/consultório)",
-      "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/ms-comercial-paineis-led.jpg"
-    },
     {
       "tema": "iluminação residencial com perfil de LED e spots no teto",
       "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/post-led-teto.jpg"
