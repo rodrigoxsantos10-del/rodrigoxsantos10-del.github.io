@@ -172,6 +172,13 @@
       "foto": "social/gbp/midia/ms-comercial-paineis-led.jpg",
       "post": "localPosts/3467695167219559314",
       "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDp1MDlPZnZMNEpoUUNvWnZNNjFfRml3"
+    },
+    {
+      "data": "2026-12-24",
+      "tema": "iluminação residencial com perfil de LED e spots no teto",
+      "foto": "social/gbp/midia/post-led-teto.jpg",
+      "post": "localPosts/5163293631143340231",
+      "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDo2TFd1UnA0ck90U3Qya3JRUjZoaldB"
     }
   ],
   "avaliacoes_respondidas": [
@@ -184,10 +191,6 @@
   ],
   "aguardando_aprovacao": [],
   "fila_posts": [
-    {
-      "tema": "iluminação residencial com perfil de LED e spots no teto",
-      "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/post-led-teto.jpg"
-    },
     {
       "tema": "manutenção elétrica para clínicas e comércios (corredor com painéis de LED)",
       "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/ms-clinica-paineis-led-corredor.jpg"
