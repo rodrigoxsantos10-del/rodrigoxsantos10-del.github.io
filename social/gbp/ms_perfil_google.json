@@ -179,6 +179,13 @@
       "foto": "social/gbp/midia/post-led-teto.jpg",
       "post": "localPosts/5163293631143340231",
       "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDo2TFd1UnA0ck90U3Qya3JRUjZoaldB"
+    },
+    {
+      "data": "2026-12-25",
+      "tema": "manutenção elétrica para clínicas e comércios (corredor com painéis de LED)",
+      "foto": "social/gbp/midia/ms-clinica-paineis-led-corredor.jpg",
+      "post": "localPosts/4825835542413144700",
+      "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDpIMWJDNGdoSFhtSGY0ZmEyVllxM1RR"
     }
   ],
   "avaliacoes_respondidas": [
@@ -190,11 +197,7 @@
     "AbFvOqmr8-jzj8A5XLKkB3jT7BJTaBCpRKqgTUiP2ddndMZyKj8tumzT433-e9zofXEpXQWfp7WQyw"
   ],
   "aguardando_aprovacao": [],
-  "fila_posts": [
-    {
-      "tema": "manutenção elétrica para clínicas e comércios (corredor com painéis de LED)",
-      "foto": "https://rodrigoxsantos10-del.github.io/social/gbp/midia/ms-clinica-paineis-led-corredor.jpg"
-    }
-  ],
-  "galeria_enviada_2026_11_26": "7 vídeos + 4 fotos (social/gbp/midia)"
+  "fila_posts": [],
+  "galeria_enviada_2026_11_26": "7 vídeos + 4 fotos (social/gbp/midia)",
+  "aviso_fotos_acabaram": "2026-12-25"
 }
