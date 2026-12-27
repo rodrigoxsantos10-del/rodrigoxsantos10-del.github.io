@@ -1,0 +1,77 @@
+[
+ {"id": "C29_reajuste", "id_tt": "T29_reajuste", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Antes de janeiro", "title": "Vai cobrar *o mesmo preço* em 2027?", "sub": "Material, combustível e ferramenta subiram. E o seu serviço?"},
+  {"kind": "item", "n": "1", "t": "Refaça a conta do custo", "d": "Some combustível, desgaste de ferramenta, celular e o seu tempo de deslocamento. *Esse é o piso*, não o preço."},
+  {"kind": "item", "n": "2", "t": "Separe mão de obra e material", "d": "Material muda de preço toda semana. Mão de obra é o seu trabalho. *Cada um com seu valor*."},
+  {"kind": "item", "n": "3", "t": "Avise antes, não na hora", "d": "Mensagem simples para os clientes fixos: *a partir de janeiro, tabela nova*. Sem pedir desculpa."},
+  {"kind": "item", "n": "4", "t": "Mostre o que está incluso", "d": "Orçamento com itens separados explica o preço sozinho. *Cliente que entende pechincha menos*."},
+  {"kind": "cta", "t": "Você vai reajustar?", "d": "Comente SIM ou NÃO. Salve para fazer a conta com calma e envie para um colega eletricista.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C30_comprovante", "id_tt": "T30_comprovante", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Na prática", "title": "Cliente pagou. *Cadê o comprovante?*", "sub": "Como fica no EletriGestor PRO."},
+  {"kind": "item", "n": "1", "t": "Lança o pagamento", "d": "Entrada, parcela ou valor total. *Na hora*, ainda na frente do cliente."},
+  {"kind": "item", "n": "2", "t": "O saldo se ajusta sozinho", "d": "O app mostra *quanto já entrou e quanto falta* daquele serviço. Sem conta de cabeça."},
+  {"kind": "item", "n": "3", "t": "Envia o comprovante", "d": "O cliente recebe o comprovante do que pagou. *Acabou o \"eu já te paguei\"*."},
+  {"kind": "stat", "big": "Zero", "t": "Discussão sobre quem pagou o quê", "d": "Tudo registrado com data e valor. *Profissional organizado passa confiança*."},
+  {"kind": "cta", "t": "Quer ver funcionando?", "d": "Comente COMPROVANTE que eu te mostro. Envie para o colega que ainda anota no caderno.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C31_erros_orcamento", "id_tt": "T31_erros_orcamento", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Orçamento", "title": "3 erros que fazem o cliente *pechinchar*", "sub": "O problema nem sempre é o preço."},
+  {"kind": "item", "n": "1", "t": "Valor jogado no WhatsApp", "d": "\"Fica R$ 800.\" Sem itens, o cliente só enxerga *um número para negociar*."},
+  {"kind": "item", "n": "2", "t": "Orçamento sem validade", "d": "O cliente some e volta três meses depois *querendo o preço antigo*. Coloque validade."},
+  {"kind": "item", "n": "3", "t": "Demora para responder", "d": "Quem manda o orçamento primeiro *sai na frente*. Passar a limpo em casa custa serviço."},
+  {"kind": "list", "t": "Orçamento que fecha tem:", "items": ["Mão de obra e material separados", "Total claro e forma de pagamento", "Validade da proposta", "Seu nome e contato"]},
+  {"kind": "cta", "t": "Qual erro você comete?", "d": "Comente 1, 2 ou 3. Salve este post para o próximo orçamento.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C32_rodrigo_2027", "id_tt": "T32_rodrigo_2027", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Último dia do ano", "title": "Sou eletricista. Minhas *4 regras* para 2027.", "sub": "Rodrigo, criador do EletriGestor PRO."},
+  {"kind": "item", "n": "1", "t": "Serviço só com orçamento aprovado", "d": "Nada de \"depois a gente vê o valor\". *Combinado antes* evita briga depois."},
+  {"kind": "item", "n": "2", "t": "Pagamento registrado na hora", "d": "Recebi, lancei. *Não confio na memória* depois de um dia inteiro de obra."},
+  {"kind": "item", "n": "3", "t": "Saber quem me deve", "d": "Nome, valor e data em uma lista. *Cobrar sem constrangimento*."},
+  {"kind": "item", "n": "4", "t": "Fechar o mês sabendo o lucro", "d": "Não só o que entrou. *O que sobrou* depois de material e combustível."},
+  {"kind": "stat", "big": "Por isso", "t": "Eu criei o EletriGestor PRO", "d": "Um app feito por eletricista, *para o dia a dia de quem trabalha em obra*."},
+  {"kind": "cta", "t": "Qual é a sua regra para 2027?", "d": "Escreva nos comentários. Feliz Ano Novo e bom trabalho!", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C33_primeiro_servico", "id_tt": "T33_primeiro_servico", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "1º de janeiro", "title": "Seu primeiro serviço de 2027, *do jeito certo*", "sub": "5 passos no EletriGestor PRO."},
+  {"kind": "item", "n": "1", "t": "Cadastra o cliente", "d": "Nome e telefone. *Uma vez só*, fica salvo para os próximos serviços."},
+  {"kind": "item", "n": "2", "t": "Monta o orçamento", "d": "Mão de obra e material separados, com total e validade. *Gera o PDF*."},
+  {"kind": "item", "n": "3", "t": "Envia no WhatsApp", "d": "O cliente recebe um orçamento *com cara de empresa*, não um áudio."},
+  {"kind": "item", "n": "4", "t": "Aprovou? Lança a entrada", "d": "O app calcula *o saldo que falta receber* e as parcelas."},
+  {"kind": "item", "n": "5", "t": "Fim do mês em uma tela", "d": "Faturamento, *quem ainda deve* e lucro do mês."},
+  {"kind": "cta", "t": "Começa 2027 assim?", "d": "Comente APP que eu te mostro. Envie para um colega que quer se organizar este ano.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C34_cobrar_dezembro", "id_tt": "T34_cobrar_dezembro", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Salve para usar", "title": "Ficou devendo de dezembro? *Cobre assim.*", "sub": "3 mensagens prontas, sem perder o cliente."},
+  {"kind": "item", "n": "1", "t": "Lembrete leve", "d": "\"Oi, Fulano! Feliz Ano Novo. Passando para lembrar do saldo de *R$ 350* do serviço do dia 18. Pode ser por Pix?\""},
+  {"kind": "item", "n": "2", "t": "Proposta de data", "d": "\"Fulano, conseguimos acertar o saldo *até sexta*? Se ficar melhor, divido em duas vezes.\""},
+  {"kind": "item", "n": "3", "t": "Firme e educado", "d": "\"Fulano, o saldo segue em aberto desde dezembro. *Preciso de uma data* para fechar essa conta.\""},
+  {"kind": "list", "t": "Antes de cobrar, tenha:", "items": ["Valor exato do saldo", "Data do serviço", "O que já foi pago", "Comprovante para enviar"]},
+  {"kind": "cta", "t": "Quantos te devem hoje?", "d": "Comente o número. Salve as mensagens e envie para um colega que precisa cobrar.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "C35_oferta", "id_tt": "T35_oferta", "brand": "eg", "slides": [
+  {"kind": "cover", "tag": "Licença anual", "title": "2027 começou. *Seu controle também?*", "sub": "EletriGestor PRO, o app do eletricista organizado."},
+  {"kind": "list", "t": "O que você leva:", "items": ["Orçamento em PDF no WhatsApp", "Entrada, parcelas e saldo", "Comprovante para o cliente", "Lista de quem te deve", "Faturamento e lucro do mês"]},
+  {"kind": "stat", "big": "R$ 497", "t": "Por ano. Pagamento único.", "d": "Dá *menos de R$ 1,40 por dia*. Menos que um café."},
+  {"kind": "stat", "big": "1 calote", "t": "Já paga o ano inteiro", "d": "Um único pagamento esquecido *custa mais que a licença*."},
+  {"kind": "cta", "t": "Compra segura pela Hotmart", "d": "Link na bio. Comente EU QUERO se tiver alguma dúvida.", "btn": "Link na bio · @eletrigestor.pro"}
+ ]},
+ {"id": "MS11_wallbox_condominio", "brand": "ms", "slides": [
+  {"kind": "cover", "tag": "Wallbox", "title": "Wallbox em *condomínio*: o que é preciso", "sub": "Etapas para instalar o carregador na sua vaga com segurança."},
+  {"kind": "item", "n": "1", "t": "Autorização do condomínio", "d": "O síndico e as regras internas definem *de onde a energia pode sair* e como passar a infraestrutura."},
+  {"kind": "item", "n": "2", "t": "Avaliação da instalação", "d": "Verificamos o ponto de energia, a distância até a vaga e *se a carga disponível comporta* o carregador."},
+  {"kind": "item", "n": "3", "t": "Circuito exclusivo", "d": "Cabos dimensionados *conforme a NBR 5410* e a potência do equipamento, em infraestrutura própria."},
+  {"kind": "item", "n": "4", "t": "Proteções e aterramento", "d": "Disjuntor dedicado, DR e DPS, seguindo o fabricante e a *NBR 17019*."},
+  {"kind": "photo", "photo": "gbp/midia/post-wallbox-chint.jpg", "t": "Instalação real MS", "d": "Carregador com *quadro de proteção dedicado*. Responsável técnico registrado no CRT e emissão de TRT."},
+  {"kind": "cta", "t": "Mora em condomínio?", "d": "Comente *WALLBOX* ou chame no WhatsApp para agendar a visita técnica.", "btn": "WhatsApp (61) 98121-4135", "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"}
+ ]},
+ {"id": "MS12_revisao_ano_novo", "brand": "ms", "slides": [
+  {"kind": "cover", "tag": "Início de ano", "title": "Revisão elétrica: *6 pontos* para checar em janeiro", "sub": "Época de chuva e calor exige mais da instalação."},
+  {"kind": "item", "n": "1", "t": "Quadro de distribuição", "d": "Conexões firmes, sem aquecimento ou marcas de queimado, e *circuitos identificados*."},
+  {"kind": "item", "n": "2", "t": "DR e DPS", "d": "O DR protege contra choque e o DPS contra surtos. *Teste e verificação* fazem parte da revisão."},
+  {"kind": "item", "n": "3", "t": "Aterramento e tomadas", "d": "Tomadas de três pinos só protegem *se o aterramento existir* e estiver ligado."},
+  {"kind": "list", "t": "E também:", "items": ["Chuveiro e ar-condicionado em circuito próprio", "Disjuntor desarmando sem motivo aparente", "Fiação aquecendo, emendas e extensões fixas"]},
+  {"kind": "photo", "photo": "gbp/midia/post-quadros.jpg", "t": "Quadros organizados", "d": "Cada circuito com sua proteção e identificação: *manutenção simples e mais segurança*."},
+  {"kind": "cta", "t": "Quer revisar a sua?", "d": "Comente *REVISÃO* ou chame no WhatsApp para agendar.", "btn": "WhatsApp (61) 98121-4135", "small": "Luziânia · Jardim Ingá · Valparaíso · Cidade Ocidental · DF"}
+ ]}
+]
