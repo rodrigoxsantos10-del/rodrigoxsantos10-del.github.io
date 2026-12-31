@@ -221,6 +221,16 @@
       "foto": "social/gbp/midia/post-quadros.jpg",
       "post": "localPosts/8924121905806424367",
       "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDpBdEhKLUgxUGx6cDlGa3lza1JYemFB"
+    },
+    {
+      "data": "2026-12-31",
+      "tema": "revisão preventiva na época de chuva (post publicado FORA desta rotina; rotina não publicou para manter 1 por dia)",
+      "foto": null,
+      "post": "localPosts/5532162928550151716",
+      "searchUrl": "https://local.google.com/place?id=3954836973882480379&use=posts&lpsid=CAIQACoeChxtc3BfaDpNTXJfQUNvd0c0clY3dzBOd1hncXFn",
+      "outros_posts_do_dia": [
+        "localPosts/631558298103469236"
+      ]
     }
   ],
   "avaliacoes_respondidas": [
